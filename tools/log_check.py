@@ -72,11 +72,14 @@ def attestation_problems(entries):
     path = ROOT / "ATTESTATION.md"
     text = path.read_text(encoding="utf-8-sig") if path.exists() else ""
     signed = bool(text) and "[not signed]" not in text
-    recorded = any(e[3] == "note" and "attestation" in e[4].lower() for e in entries)
+    marks = [e for e in entries if e[3] == "note" and "attestation" in e[4].lower()]
+    recorded = bool(marks)
     if entries and not signed:
         return ["ATTESTATION.md is not signed, but the log has lines: ask the owner, sign it, then log it"]
     if signed and not recorded:
         return ["ATTESTATION.md is signed but no log line records it: add a `note` line 'attestation signed'"]
+    if marks and entries[0] is not marks[0] and "late" not in marks[0][7].lower():
+        return ["the attestation line must be the first line in the log (if you signed earlier, write its result as 'recorded late')"]
     return []
 
 

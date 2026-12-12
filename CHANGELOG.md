@@ -1,5 +1,8 @@
 # Changes
 
+## 0.3.1 (2026-12-12)
+- Second cold test: START.md is now enough for a first session (attestation, ID, register row, log line format and the first log line are on the page); `CLAUDE.md` is a one-line pointer to `AGENTS.md`; `tools/log_check.py` now requires the attestation line to be the first line in the log (result "recorded late" for upgrades).
+
 ## 0.3.0 (2026-12-12)
 - One-page `START.md` is now the first file an assistant reads (BOOTSTRAP is the long form).
 - Attestation must be signed and logged: the first log line is a `note | attestation signed` line, and `tools/log_check.py` fails if it is unsigned or unrecorded.
