@@ -1,5 +1,8 @@
 # Changes
 
+## 0.3.2 (2026-12-12)
+- Third cold test: ID place fallback (`home`), note that an empty IDENTITY.md on day one is normal and the attestation line comes first, `note` listed for lone assistants, day-zero review stops after step 3.
+
 ## 0.3.1 (2026-12-12)
 - Second cold test: START.md is now enough for a first session (attestation, ID, register row, log line format and the first log line are on the page); `CLAUDE.md` is a one-line pointer to `AGENTS.md`; `tools/log_check.py` now requires the attestation line to be the first line in the log (result "recorded late" for upgrades).
 
