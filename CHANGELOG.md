@@ -1,5 +1,11 @@
 # Changes
 
+## 0.3.0 (2026-12-12)
+- One-page `START.md` is now the first file an assistant reads (BOOTSTRAP is the long form).
+- Attestation must be signed and logged: the first log line is a `note | attestation signed` line, and `tools/log_check.py` fails if it is unsigned or unrecorded.
+- New rules 9 to 14: attestation first, owner's words beat files, upgrades never overwrite the owner's files, weekly backup, log lines are never edited, keep logs and plans small.
+- If you are upgrading from 0.2.x and already signed: add one `note | attestation signed` line to your log so the checker passes. Nothing else of yours changes.
+
 ## 0.2.4 (2026-12-12)
 - From a cold test with a lone offline assistant: working-alone block moved to the top of the bootstrap (skip pull, push, memory and sending when you do not have them), one-line attestation prompt (a yes in chat is the signature), a day-zero review route, and the Collective question moves to the second review. No other change.
 

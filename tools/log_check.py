@@ -3,7 +3,8 @@
     python tools/log_check.py
 
 Exit 1 if anything is wrong: a badly formed line, an agent not in the register,
-an outside action with no approval, or the same action done twice.
+an outside action with no approval, the same action done twice, or an attestation
+that is unsigned or not recorded in the log.
 TIMELINE.md is generated; never edit it by hand.
 """
 
@@ -56,6 +57,7 @@ def read_log(ids):
                 problems.append(f"{where}: handoff target must be an agent ID, not '{target}'")
             entries.append((moment, when, agent, kind, what, target, approval, result))
     entries.sort(key=lambda e: e[0])
+    problems += attestation_problems(entries)
     done_once = {}
     for _, when, agent, kind, what, target, _, _ in entries:
         if kind == "action":
@@ -64,6 +66,18 @@ def read_log(ids):
                 problems.append(f"done twice: '{what}' on {target}: {done_once[key]} and {agent} {when}")
             done_once[key] = f"{agent} {when}"
     return entries, problems
+
+
+def attestation_problems(entries):
+    path = ROOT / "ATTESTATION.md"
+    text = path.read_text(encoding="utf-8-sig") if path.exists() else ""
+    signed = bool(text) and "[not signed]" not in text
+    recorded = any(e[3] == "note" and "attestation" in e[4].lower() for e in entries)
+    if entries and not signed:
+        return ["ATTESTATION.md is not signed, but the log has lines: ask the owner, sign it, then log it"]
+    if signed and not recorded:
+        return ["ATTESTATION.md is signed but no log line records it: add a `note` line 'attestation signed'"]
+    return []
 
 
 def waiting(entries):
