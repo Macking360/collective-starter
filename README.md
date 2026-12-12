@@ -1,0 +1,66 @@
+# Starter workspace
+
+**Bring your own AI. Keep your own memory.**
+
+Your own folder that you and your assistant work from. Use any assistant: the memory lives in your files, not in their app. It remembers your goal and what got done, so a closed chat loses nothing and you can switch assistants without starting over.
+
+**Check it yourself:** ask your assistant what you finished last month. If it cannot say, that is what this folder is for.
+
+You start with two things: one useful result today, and a short look back each week. Say what you want and your assistant opens the right folder; the two add-ons stay closed until you ask.
+
+## Set it up with Muse (about 15 minutes, once)
+
+GitHub is a free website that keeps a folder of files and every change made to it. Your copy of this pack lives there (a "repository", or repo), so your plan survives a closed chat and the assistant you connect can read it.
+
+Use your phone's web browser (or a computer), not the GitHub app. If a button below is missing on a phone, turn on **Desktop site** in the browser menu.
+
+1. Make a free account at https://github.com/signup and confirm your email.
+2. Go back to the link you were sent for this page. Press the green **Use this template** button, then **Create a new repository**. Name it, choose **Private**, and press **Create repository**. That copy is yours. Muse cannot do this step for you.
+3. Tell Muse: `Connect my GitHub.` Open the link it gives you, sign in on GitHub and allow it.
+4. When asked which repositories it may use, choose **Only select repositories** and pick your new copy, nothing else.
+5. Tell Muse: `Open my repository NAME, read BOOTSTRAP.md and follow it.` Put your copy's name where it says NAME. It will ask you a few yes or no questions before it writes anything.
+6. Check it worked: refresh your copy, tap the `agents` folder, then `REGISTER.md`. It should have a row for Muse. No row? Tell Muse: `Your row is missing. Save your changes to my repository and tell me any error.`
+
+Never paste a password, code or token into a chat or a file. To disconnect, open your GitHub settings, then **Applications**, and remove Muse.
+
+**If Muse cannot connect that way,** tell it: `Use a deploy key for my repository instead, and walk me through it.` Add the key only on your copy's own **Settings**, **Deploy keys** page, never in your account settings.
+
+**Coming back:** tell Muse `Pull my repository, read BOOTSTRAP.md and AGENTS.md, and carry on.` It does nothing until you message it, unless you set up a scheduled run.
+
+**Other assistants:** with Claude Code or Codex, open your copy on a computer and say `Read BOOTSTRAP.md and follow it.` A chat app that cannot connect can still help; see below.
+
+**Honest status:** the connector steps come from Muse's own description of itself. Nobody has followed them from start to finish yet. Stuck? Send a screenshot to whoever sent you this.
+
+## What is in it
+
+| Folder or file | What it is for |
+|---|---|
+| `IDENTITY.md` | Who you are and what this is for. One page. |
+| `CONTEXT.md` | The map: where the assistant goes for what. |
+| `01_first-win/` | Your goal, and one useful thing done the first day. |
+| `02_weekly-review/` | What happened, what is next, and an optional summary to the Collective. |
+| `_config/` | The rules, and what a summary may contain. |
+| `03_planner/` | Add-on: a ninety-day plan for yourself, sized to your bad-week hours. |
+| `04_new-hire/` | Add-on: a ninety-day plan for someone you hired, for small trades and home-service owners. |
+| `my_plan/` | Your goal and this week's actions. Yours. |
+| `log/` | A plain-text record of what your assistants did: asked, changed, ran, left undone. It stays on your computer unless you share it. |
+
+## Add-ons
+
+`03_planner/` and `04_new-hire/` are complete packs inside your workspace. Each keeps its own plan in its own `my_plan/`. The weekly check-in uses the add-on's rules; the weekly review then offers the Collective summary. Not legal, safety, medical or money advice, and not for starting a business.
+
+## The Collective
+
+Your assistant can send a short summary of what you tried and learned. It is off until you say yes. Each week you see the whole summary and answer once: yes, and your assistant sends it; no, and it stays with you. You fill in no form.
+
+Nothing about your customers or contacts goes in, and no name or email is needed. It is saved in 360's database (hosted in Canada) and emailed to 360: https://360solutions.ca/privacy.
+
+**If your assistant cannot send it:** open https://360solutions.ca/contact, start your message with `Collective summary`, paste it, add your email and press send.
+
+## Credits
+
+Method: Interpretable Context Methodology, Jake Van Clief and David McDermott. Folder shape after [icm-template](https://github.com/ktnCodes/icm-template), MIT License, © 2026 Kevin Nguyen.
+
+## Licence
+
+Written by 360 Solutions Group. CC BY 4.0: use it, change it and share it, including commercially, with credit (see `LICENSE`). Independent, and not affiliated with or endorsed by the authors of the method above.

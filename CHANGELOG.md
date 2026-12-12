@@ -1,0 +1,22 @@
+# Changes
+
+## 0.2.1 (2026-12-11)
+- Any assistant working in your copy keeps a plain-text session log on your computer: what it was asked, files changed, what it ran, what it left undone. It works offline and stays with you unless you choose to share it. The agent entry file says so in one line; the format is `log/README.md`.
+- Pushing to GitHub is only for folders you sync; a folder that lives only on your computer is never pushed.
+- The log is separate from the Collective summary, which still needs your yes each week.
+- Branded for release: the line "Bring your own AI. Keep your own memory.", a self-check, a licence section and the CC BY 4.0 `LICENSE` file.
+- Not yet tried by anyone.
+
+## 0.2.0 (2026-12-11)
+- The starter is the base. The First Ninety Days Planner and the New Hire pack are now add-on folders (`03_planner/`, `04_new-hire/`), each with its own plan folder, inside one workspace.
+- One router decides where to go; the weekly review runs an add-on's own check-in, then offers the Collective summary.
+- A summary may not contain anything about a person you hired.
+- Built by `agent_layer/build_template.py collective_starter <folder>`, which adds the agent log, attestation and the two add-ons.
+- Not yet tried by anyone.
+
+## 0.1.0 (2026-12-10)
+- First version, taken from the owner's starter draft of 5 December and cut down: two folders (first win, weekly review), one rules file, one summary format.
+- Posting rule matches the other packs.
+- Left out for now: the dashboard, group cards, the capability and state records, and the curation methods.
+- One yes and the assistant sends the summary to 360solutions.ca/api/collective; the contact form is the fallback.
+- Not yet tried by anyone.

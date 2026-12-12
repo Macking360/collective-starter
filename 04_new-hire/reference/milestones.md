@@ -1,0 +1,6 @@
+# What each block could look like for a trades hire (pick, do not stack)
+Examples to adapt to the owner's answers. They are suggestions (typical, not guaranteed), not standards, and none says a task is safe or legal for an unlicensed person.
+- Block 1, start (days 1-30, safe-to-work basics): the new hire has been shown your tools and anything you travel with; knows who to ask and how; has done one ordinary job alongside the owner or helper; and the owner has written down which tasks need a licensed person or supervision, after checking with the regulator.
+- Block 2, build (days 31-60, working alongside): the new hire does [part: you pick] of a typical job (the owner picks the part, for example setup, cleanup or a simple repeat task) with someone present, and one thing that went wrong has been talked through.
+- Block 3, review (days 61-90, working alone with a check): on tasks the owner has confirmed are allowed, the new hire does one job alone and the owner checks the result afterwards; then owner and hire decide what to continue, change or hand over next.
+One named milestone per block, written so the owner can tell it is done. Block 3's milestone is tied to the owner's own day-90 sentence, so two owners get different ones.

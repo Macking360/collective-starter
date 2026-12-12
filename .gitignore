@@ -1,0 +1,3 @@
+# Rebuilt by tools/log_check.py on each machine; committing it makes agents collide.
+TIMELINE.md
+__pycache__/
