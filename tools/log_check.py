@@ -33,7 +33,7 @@ def read_log(ids):
             where = f"{path.relative_to(ROOT).as_posix()}:{number}"
             fields = [f.strip() for f in line[2:].split("|")]
             if len(fields) != 7:
-                problems.append(f"{where}: needs 7 fields, has {len(fields)}")
+                problems.append(f"{where}: needs 7 fields, has {len(fields)} (fix the format in place and add a note line saying so)")
                 continue
             when, agent, kind, what, target, approval, result = fields
             try:

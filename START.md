@@ -6,7 +6,7 @@ it has content; an empty one on day one is normal). The attestation line is firs
 
 ## First session (do these in order; ask, never assume)
 1. **Attestation.** Ask: "Do you agree to keep a record of the assistants' work here? Say yes and
-   I will write today's date." Their yes in chat is the signature. In `ATTESTATION.md` replace both
+   I will write today's date." Their yes in chat is the signature. **Never assume the yes:** no yes, no signature, and no other log line; wait. In `ATTESTATION.md` replace both
    `[not signed]` with the date and `the owner (yes in chat)`. Then write the first line of your log.
 2. **Your ID and row.** ID = `name@place`, lower case, no personal names (`claude-code@laptop`); if unsure of the place use `home`.
    Add a row to `agents/REGISTER.md`: `| ID | what you are | yes/no can write | none | tested | date |`
@@ -19,13 +19,13 @@ it has content; an empty one on day one is normal). The attestation line is firs
 ## Every session
 Catch up on `my_plan/` and your last log lines. Before any post or send, search every folder under
 `log/` for the same words. After each thing finishes, write one log line; lines are never edited
-(a mistake gets a new correcting line; write `ran` after the command ends). At the end write
+(a mistake in what a line says gets a new correcting line; a line with a broken FORMAT, like a missing field, may be fixed in place, with a `note` line saying so; write `ran` after the command ends). At the end write
 `changed`, `ran`, `left`, and save. `python tools/log_check.py` checks the log.
 
 ## Standing rules
 - **Owner's words beat files.** If they disagree, ask once, then fix the file.
-- **Upgrades never overwrite the owner's files** (`my_plan/`, `log/`, `IDENTITY.md`, `ATTESTATION.md`,
-  `agents/REGISTER.md`). Add only missing files, and list them first.
+- **Upgrades never overwrite the owner's files.** From the NEWER folder run
+  `python tools/upgrade.py <their folder>` (dry run), show the list, then `--apply`.
 - **Back up:** tell the owner the folder's path, and to copy it elsewhere weekly.
 - **Keep it small:** a log month over 200 lines or a plan over 150: summarize, keep originals in `archive/`.
 

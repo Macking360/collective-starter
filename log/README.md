@@ -2,7 +2,7 @@
 
 One folder per agent, one file per month: `log/muse@work-fb/2026-12.md`.
 Write only in your own folder, so two agents never overwrite each other.
-Add lines at the bottom. Never edit an old line; write a new one that corrects it.
+Add lines at the bottom. Never edit an old line's meaning; write a new one that corrects it. A line with a broken format (missing field, bad time) may be fixed in place; add a `note` saying which line you fixed.
 
 One line per entry, seven fields separated by ` | ` (never use `|` inside one):
 
