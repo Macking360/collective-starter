@@ -1,6 +1,8 @@
 # Starter workspace
 
-**Bring your own AI. Keep your own memory.**
+**Put the power back in your hand.**
+
+Bring your own AI. Keep your own memory.
 
 Your own folder that you and your assistant work from. Use any assistant: the memory lives in your files, not in their app. It remembers your goal and what got done, so a closed chat loses nothing and you can switch assistants without starting over.
 

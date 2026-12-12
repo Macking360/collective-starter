@@ -1,5 +1,8 @@
 # Changes
 
+## 0.2.2 (2026-12-11)
+- README headline: "Put the power back in your hand.", with "Bring your own AI. Keep your own memory." as the plain explanation under it. No other change.
+
 ## 0.2.1 (2026-12-11)
 - Any assistant working in your copy keeps a plain-text session log on your computer: what it was asked, files changed, what it ran, what it left undone. It works offline and stays with you unless you choose to share it. The agent entry file says so in one line; the format is `log/README.md`.
 - Pushing to GitHub is only for folders you sync; a folder that lives only on your computer is never pushed.
