@@ -1,5 +1,8 @@
 # Changes
 
+## 0.2.4 (2026-12-12)
+- From a cold test with a lone offline assistant: working-alone block moved to the top of the bootstrap (skip pull, push, memory and sending when you do not have them), one-line attestation prompt (a yes in chat is the signature), a day-zero review route, and the Collective question moves to the second review. No other change.
+
 ## 0.2.3 (2026-12-12)
 - Works with one assistant alone: new "Working alone" section in the bootstrap, log README says which kinds a lone assistant uses, and "cannot write" no longer needs a second assistant (the owner can paste the lines in). No other change.
 

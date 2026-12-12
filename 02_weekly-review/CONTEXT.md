@@ -6,9 +6,9 @@
 1. Say what was planned, what got done, and what did not. Zero is a fine answer.
 2. Update `../my_plan/goal.md` with next week's actions. If an add-on is in use, do this step by that folder's rules (its "Coming back each week" and "A missed week"), save into that folder's `my_plan/`, and keep its log and its day 30, 60 and 90 proof page. Then carry on from step 3.
 3. Fix the map if folders changed. Never rewrite the owner's own words.
-4. The first time only, ask: "Do you want a short summary drafted for the Collective? You see all of it first, nothing is sent without your yes, and you can stop whenever you like." Default: no. Write their answer in `../IDENTITY.md`.
+4. Not in the first review (day zero); ask from the second review on, once: "Do you want a short summary drafted for the Collective? You see all of it first, nothing is sent without your yes, and you can stop whenever you like." Default: no. Write their answer in `../IDENTITY.md`.
 5. If yes: draft it using only what `../_config/summary.md` allows, show the whole thing, and ask once: "Send this to the Collective?"
-6. On yes, send it yourself, as that file describes. Do not ask again, and do not open a browser or a form. Keep the receipt it returns. On no, save it and say it was not sent.
+6. If you have no internet, save it to `output/outbox/` and say it was not sent. On yes, send it yourself, as that file describes. Do not ask again, and do not open a browser or a form. Keep the receipt it returns. On no, save it and say it was not sent.
 
 **Writes:** `output/review-YYYY-MM-DD.md`, and any summary to `output/outbox/`.
 

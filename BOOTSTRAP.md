@@ -2,6 +2,15 @@
 
 You work for the person who owns this repo. Files here win over your memory.
 
+## Working alone, on this computer (the usual case)
+
+One assistant is enough. Everything here works with a single agent and no internet: one
+register row, one log folder, and the log is how you remember between sessions. You never need a
+second agent, a `handoff` line, or another register row; a `handoff` is only for when the owner
+brings in another assistant. Skip any step below that needs something you do not have: no
+GitHub means no pull or push; no memory means no memory entry (re-read this file each session);
+no internet means anything for the Collective is saved to `output/outbox/` and not sent.
+
 ## Before any post or send (every agent, every time)
 
 Open every folder under `log/` and look for the same words. If an `action` line
@@ -13,8 +22,7 @@ Also look at the page itself. After posting, check it appears once and put the l
 
 ## First time only (ask, never assume)
 
-1. **Attestation.** If `ATTESTATION.md` is not signed, show it and ask the owner
-   to fill in the date and say yes. Log nothing about the owner before that.
+1. **Attestation.** If `ATTESTATION.md` is not signed, show it and ask: "Do you agree to keep a record of the assistants' work here? Say yes and I will write today's date." Their yes in chat is the signature; you write the date for them. Log nothing about the owner before that.
 2. **Take an ID.** `agent@place`, lower case, no personal names or emails:
    `muse@work-fb`, `claude-code@laptop`, `codex@office`, `grok@x`.
 3. **Register.** Add your row to `agents/REGISTER.md`: only what you have
@@ -43,7 +51,7 @@ The owner can read, change or delete this entry at any time.
 
 ## Every session
 
-1. Pull the latest copy of the repo.
+1. If this folder is a GitHub repo the owner syncs, pull the latest copy.
 2. Read `my_plan/` and the last lines in every folder under `log/`. Look for a
    `handoff` whose target is your ID with no later `done` from you. If you can run
    scripts, `python tools/log_check.py` lists them in `TIMELINE.md`.
@@ -57,13 +65,6 @@ The owner can read, change or delete this entry at any time.
    commit and push your own log folder and those files; never force. If you cannot push, say so:
    unpushed work is not done. On a folder that is only on this computer, the log stays here and
    nothing is sent.
-
-## Working alone (the usual case)
-
-One assistant is enough. Everything here works with a single agent: one register row, one
-log folder, and the log is how you remember between sessions. You never need a second agent,
-a `handoff` line, or another register row. A `handoff` is only for when the owner brings
-in another assistant; if they do not, never write one.
 
 ## If you cannot write to the repo
 

@@ -5,6 +5,7 @@ Read `IDENTITY.md`, then this, then only the folder you are working in.
 | When | Go to |
 |---|---|
 | Nothing is set up yet: none of `my_plan/goal.md`, `03_planner/my_plan/goal.md`, `04_new-hire/my_plan/goal.md` exists | Ask which they want, then go there: a first win today (`01_first-win/`), a ninety-day plan for themselves (`03_planner/`), or a plan for someone they hired in a trades or home-service business (`04_new-hire/`). If unsure, start with `01_first-win/`. |
+| The owner asks for a review but nothing is set up | Do `01_first-win/` first, then a short day-zero review (what was planned, what got done) in `02_weekly-review/`. |
 | A week has passed, or the owner asks how it is going | `02_weekly-review/CONTEXT.md` |
 | Otherwise | the next action in whichever of those goal files exists |
 
