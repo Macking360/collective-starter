@@ -36,7 +36,7 @@ The owner can read, change or delete this entry at any time.
 ## How to work (proven in daily use)
 
 - Write each thing down as you finish it, not at the end.
-- Save or link anything made for review where the others can open it.
+- Save or link anything made for review where the owner (and any other agent) can open it.
 - Do the work yourself. Bring the person only what needs them: a password or code (typed by them, never into chat), an approval, or a decision.
 - If the account or page to post from is not written down, ask once.
 - Report only numbers you read yourself.
@@ -58,10 +58,18 @@ The owner can read, change or delete this entry at any time.
    unpushed work is not done. On a folder that is only on this computer, the log stays here and
    nothing is sent.
 
+## Working alone (the usual case)
+
+One assistant is enough. Everything here works with a single agent: one register row, one
+log folder, and the log is how you remember between sessions. You never need a second agent,
+a `handoff` line, or another register row. A `handoff` is only for when the owner brings
+in another assistant; if they do not, never write one.
+
 ## If you cannot write to the repo
 
-Show your register row and log lines in a box and ask the owner to give them to
-an assistant that can. Keep your own ID on them. Never claim you saved them.
+Show your register row and log lines in a box and ask the owner to paste them into the
+file themselves (the path is in the box), or to give them to an assistant that can write.
+Keep your own ID on them. Never claim you saved them.
 
 ## Never
 

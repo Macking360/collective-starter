@@ -10,6 +10,9 @@ One line per entry, seven fields separated by ` | ` (never use `|` inside one):
 - time | your ID | kind | what | target | approval | result
 ```
 
+Working alone? You only ever write `request`, `changed`, `ran`, `left` and, for outside actions,
+`claim` and `action`. `handoff` and `done` exist only for when the owner adds a second assistant.
+
 - **time:** with its zone, `2026-12-14T09:05-08:00`. Read it from the computer. If
   you cannot, use `T00:00Z` with the date and write "time unknown" in the result.
 - **kind:** `request` (what you were asked), `reply`, `note`, `claim` (about to

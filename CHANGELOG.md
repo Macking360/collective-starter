@@ -1,5 +1,8 @@
 # Changes
 
+## 0.2.3 (2026-12-12)
+- Works with one assistant alone: new "Working alone" section in the bootstrap, log README says which kinds a lone assistant uses, and "cannot write" no longer needs a second assistant (the owner can paste the lines in). No other change.
+
 ## 0.2.2 (2026-12-11)
 - README headline: "Put the power back in your hand.", with "Bring your own AI. Keep your own memory." as the plain explanation under it. No other change.
 
