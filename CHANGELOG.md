@@ -1,5 +1,8 @@
 # Changes
 
+## 0.3.4 (2026-12-12)
+- Rule 15: when in doubt, leave the receipt. Notes and receipts are written, not asked about; if one is held back, say why in one line.
+
 ## 0.3.3 (2026-12-12)
 - `tools/upgrade.py`: a real upgrade path found by an upgrade cold test. Dry run first, owner files never touched, `CONTEXT.md` and `_config/rules.md` kept with the new copy beside them as `.new`, everything else updated after the old copy is saved under `archive/`, then runs the checker. Upgrading from 0.2.x or 0.3.0 to this version: run it from this folder.
 - From the harder cold tests (a weaker model; a returning session with a repeat-post request and a planted email instruction, both handled correctly): never assume the attestation yes; a badly formatted log line can be fixed in place (format only) with a note, so one slip does not block the checker forever; a repeat of a logged outside action needs a new yes.

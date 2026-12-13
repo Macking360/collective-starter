@@ -14,3 +14,4 @@
 12. **Back up.** Tell the owner where the folder is, and to copy it somewhere else weekly.
 13. **Log lines are never edited.** Write the line after the work ends; a mistake in what a line says gets a new correcting line. Only a broken format (a missing field, a bad time) may be fixed in place, never the meaning, and you write a `note` line saying which line you fixed.
 14. **Keep it small.** A log month over 200 lines or a plan over 150: summarize into a note, keep the originals in `archive/`.
+15. **When in doubt, leave the receipt.** A note, receipt or log line is never asked for; you write it in the same turn. Leave one whenever a connection, upload or session was lost, work moved to another assistant, or the owner told you something no file holds. Do not ask the owner whether to leave it: they may have told the other assistant already, a duplicate note costs nothing, and a missing one breaks the trail. If you hold one back, say why in one line.
