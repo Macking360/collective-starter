@@ -8,7 +8,7 @@ Your own folder that you and your assistant work from. Use any assistant: the me
 
 **Check it yourself:** ask your assistant what you finished last month. If it cannot say, that is what this folder is for.
 
-You start with two things: one useful result today, and a short look back each week. Say what you want and your assistant opens the right folder; the two add-ons stay closed until you ask.
+You start with two things: one useful result today, and a short look back each week. Say what you want and your assistant opens the right folder.
 
 ## Set it up with Muse (about 15 minutes, once)
 
@@ -42,14 +42,8 @@ Never paste a password, code or token into a chat or a file. To disconnect, open
 | `01_first-win/` | Your goal, and one useful thing done the first day. |
 | `02_weekly-review/` | What happened, what is next, and an optional summary to the Collective. |
 | `_config/` | The rules, and what a summary may contain. |
-| `03_planner/` | Add-on: a ninety-day plan for yourself, sized to your bad-week hours. |
-| `04_new-hire/` | Add-on: a ninety-day plan for someone you hired, for small trades and home-service owners. |
 | `my_plan/` | Your goal and this week's actions. Yours. |
 | `log/` | A plain-text record of what your assistants did: asked, changed, ran, left undone. It stays on your computer unless you share it. |
-
-## Add-ons
-
-`03_planner/` and `04_new-hire/` are complete packs inside your workspace. Each keeps its own plan in its own `my_plan/`. The weekly check-in uses the add-on's rules; the weekly review then offers the Collective summary. Not legal, safety, medical or money advice, and not for starting a business.
 
 ## The Collective
 

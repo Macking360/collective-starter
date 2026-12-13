@@ -1,5 +1,8 @@
 # Changes
 
+## 0.4.0 (2026-12-13)
+- The Starter ships alone: first win and weekly review. The planner and new-hire add-on folders are removed from the download, and the router no longer asks a new owner to choose between them on day one. Those packs stay available as their own downloads, picked up when the owner needs them. Owners who already added them as folders keep them; upgrades never touch added files.
+
 ## 0.3.5 (2026-12-12)
 - Clearer yes: a note or receipt for another assistant needs no yes (`START.md` rule, Starter rule 15); a yes is for outside actions and the ask names the exact words, where they go, who sees them, and why a yes is needed (rule 4). Also in `START.md`, so the Planner and New Hire packs carry it.
 
