@@ -17,7 +17,7 @@ Working alone? You only ever write one `note` (the attestation), then `request`,
   you cannot, use `T00:00Z` with the date and write "time unknown" in the result.
 - **kind:** `request` (what you were asked), `reply`, `note`, `claim` (about to
   do), `action` (did something outside the repo), `handoff` (target is another
-  agent's ID), `done` (finished a handoff; repeat its "what")
+  agent's ID), `done` (finished a handoff; repeat its "what"), `check` (you looked back at your own last reply, found a gap or an unverified claim, and say what you did; see `agents/PREFLIGHT.md`)
 - **approval:** who asked or told you, and when. Required for `action`; otherwise `-`
 
 For a session on the owner's own computer, also write these, so the owner can see afterwards

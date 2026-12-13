@@ -1,5 +1,11 @@
 # Changes
 
+## 0.5.0 (2026-12-13)
+- `agents/PREFLIGHT.md`: one page every assistant runs. Know your limits (route, write, read back, tool calls per reply, schedule), check before each operation, read back after, and a next-reply check where the assistant looks back at its own last reply and corrects a slip. Works for an assistant that can only do one thing per reply.
+- Clearer attestation wording and the rule that the attestation line comes first in the log; routine read-backs may wait until the end of the session for an assistant that does one thing per reply.
+- New log kind `check`; `tools/log_check.py` accepts it. New Starter rule 16.
+- `agents/CARDS.md` updated from real tests: Muse connects through its GitHub connector (each save needs the owner's Approved reply; a deploy key does not work from Muse), plus Gemini routes with honest status.
+
 ## 0.4.1 (2026-12-13)
 - Day zero in the README: make your own private copy with "Use this template" (no zip, nothing to unpack); zip is only the no-GitHub fallback.
 - The owner's goal questions now come first, before the attestation. They write and log nothing, so the first thing a new owner meets is their own goal, not paperwork. The attestation is still signed and logged before any file is written.

@@ -20,18 +20,19 @@ Use your phone's web browser (or a computer), not the GitHub app. If a button be
 2. Go back to the link you were sent for this page. Press the green **Use this template** button, then **Create a new repository**. Name it, choose **Private**, and press **Create repository**. That copy is yours. Muse cannot do this step for you.
 3. Tell Muse: `Connect my GitHub.` Open the link it gives you, sign in on GitHub and allow it.
 4. When asked which repositories it may use, choose **Only select repositories** and pick your new copy, nothing else.
-5. Tell Muse: `Open my repository NAME, read BOOTSTRAP.md and follow it.` Put your copy's name where it says NAME. It will ask you a few yes or no questions before it writes anything.
-6. Check it worked: refresh your copy, tap the `agents` folder, then `REGISTER.md`. It should have a row for Muse. No row? Tell Muse: `Your row is missing. Save your changes to my repository and tell me any error.`
+5. Tell Muse: `Open my repository NAME, read AGENTS.md and let's start.` Put your copy's name where it says NAME. It will ask you a few yes or no questions before it writes anything.
+6. **Approve each save.** When Muse wants to write to your copy it shows an approval card. Nothing is saved until you reply **Approved** in the Muse chat. If a write fails with "policy_denied" or "This action was not performed", that means you have not approved yet: ask Muse to try again and reply Approved when the card appears. Read what the card says first: it should name only your copy.
+7. Check it worked: refresh your copy, tap the `agents` folder, then `REGISTER.md`. It should have a row for Muse. No row? Tell Muse: `Your row is missing. Save your changes to my repository and tell me any error.`
 
 Never paste a password, code or token into a chat or a file. To disconnect, open your GitHub settings, then **Applications**, and remove Muse.
 
-**If Muse cannot connect that way,** tell it: `Use a deploy key for my repository instead, and walk me through it.` Add the key only on your copy's own **Settings**, **Deploy keys** page, never in your account settings.
+**If Muse cannot connect that way,** stop and tell whoever sent you this page. Do not try a deploy key: Muse reported on 2026-12-13 that its network blocks git over SSH, and a deploy key is SSH. Until that is sorted out, use Claude Code or Codex, which open your copy directly.
 
-**Coming back:** tell Muse `Pull my repository, read BOOTSTRAP.md and AGENTS.md, and carry on.` It does nothing until you message it, unless you set up a scheduled run.
+**Coming back:** tell Muse `Pull my repository, read AGENTS.md, and carry on.` It does nothing until you message it, unless you set up a scheduled run.
 
-**Other assistants:** with Claude Code or Codex, open your copy on a computer and say `Read BOOTSTRAP.md and follow it.` A chat app that cannot connect can still help; see below.
+**Other assistants:** with Claude Code or Codex, open your copy on a computer and say `Read AGENTS.md and let's start.` A chat app that cannot connect can still help; see below.
 
-**Honest status:** the connector steps come from Muse's own description of itself. Nobody has followed them from start to finish yet. Stuck? Send a screenshot to whoever sent you this.
+**Honest status:** the connector steps come from Muse's own description of itself. Nobody has followed them from start to finish yet, and Muse's connector was failing on 2026-12-13. Stuck? Send a screenshot to whoever sent you this.
 
 ## Day zero: get your own copy (no zip needed)
 

@@ -14,7 +14,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-KINDS = {"request", "reply", "note", "claim", "action", "handoff", "done", "changed", "ran", "left"}
+KINDS = {"request", "reply", "note", "claim", "action", "handoff", "done", "changed", "ran", "left", "check"}
 
 
 def registered():
