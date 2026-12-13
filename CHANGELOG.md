@@ -1,5 +1,9 @@
 # Changes
 
+## 0.4.1 (2026-12-13)
+- Day zero in the README: make your own private copy with "Use this template" (no zip, nothing to unpack); zip is only the no-GitHub fallback.
+- The owner's goal questions now come first, before the attestation. They write and log nothing, so the first thing a new owner meets is their own goal, not paperwork. The attestation is still signed and logged before any file is written.
+
 ## 0.4.0 (2026-12-13)
 - The Starter ships alone: first win and weekly review. The planner and new-hire add-on folders are removed from the download, and the router no longer asks a new owner to choose between them on day one. Those packs stay available as their own downloads, picked up when the owner needs them. Owners who already added them as folders keep them; upgrades never touch added files.
 

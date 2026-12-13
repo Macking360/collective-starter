@@ -33,6 +33,14 @@ Never paste a password, code or token into a chat or a file. To disconnect, open
 
 **Honest status:** the connector steps come from Muse's own description of itself. Nobody has followed them from start to finish yet. Stuck? Send a screenshot to whoever sent you this.
 
+## Day zero: get your own copy (no zip needed)
+
+1. Make a free GitHub account (https://github.com/signup).
+2. Open this page, press the green **Use this template**, then **Create a new repository**. Name it, choose **Private**, press **Create repository**. That copy is yours, already unpacked.
+3. Give your assistant that one repository (Muse: say `Connect my GitHub` and choose **Only select repositories**; Claude Code or Codex: open it on a computer). Then say: `Read AGENTS.md and let's start.`
+
+No GitHub? Press **Code**, then **Download ZIP**, unzip it, and open the folder in an assistant that can read a folder. Never put the zip file itself in a repo.
+
 ## What is in it
 
 | Folder or file | What it is for |

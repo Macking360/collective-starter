@@ -24,6 +24,8 @@ Also look at the page itself. After posting, check it appears once and put the l
 
 ## First time only (ask, never assume)
 
+0. **Goal first.** Ask the owner the goal questions in the pack (`01_first-win/CONTEXT.md`) before anything else. They write and log nothing. Then step 1.
+
 1. **Attestation.** If `ATTESTATION.md` is not signed, show it and ask: "Do you agree to keep a record of the assistants' work here? Say yes and I will write today's date." Their yes in chat is the signature; you write the date for them, and `Signed: the owner (yes in chat)`. **Then log it, always:** `- <time> | <your ID> | note | attestation signed | ATTESTATION.md | owner <date and time of the yes> | recorded`. That line is the first line in your log. Log nothing about the owner before it. `tools/log_check.py` fails if attestation is unsigned or unrecorded.
 2. **Take an ID.** `agent@place`, lower case, no personal names or emails:
    `muse@work-fb`, `claude-code@laptop`, `codex@office`, `grok@x`.
