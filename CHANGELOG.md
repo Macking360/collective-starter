@@ -1,5 +1,8 @@
 # Changes
 
+## 0.3.5 (2026-12-12)
+- Clearer yes: a note or receipt for another assistant needs no yes (`START.md` rule, Starter rule 15); a yes is for outside actions and the ask names the exact words, where they go, who sees them, and why a yes is needed (rule 4). Also in `START.md`, so the Planner and New Hire packs carry it.
+
 ## 0.3.4 (2026-12-12)
 - Rule 15: when in doubt, leave the receipt. Notes and receipts are written, not asked about; if one is held back, say why in one line.
 
