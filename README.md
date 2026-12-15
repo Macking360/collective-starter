@@ -13,6 +13,7 @@ You start with two things: one useful result today, and a short look back each w
 ## Before you start (two minutes, saves you taps later)
 
 - **Have these ready:** a free GitHub account, a Muse account, and your phone or a computer. Nothing to install.
+- **Turn on GitHub's email privacy first (one minute).** On github.com open Settings, then **Emails**, and turn on **Keep my email addresses private** and **Block command line pushes that expose my email**. Under Settings, then **Public profile**, leave Public email on **Don't show my email address**. Why: an assistant that saves to your copy makes changes that carry your GitHub name and email. With these on, GitHub shows a private noreply address instead, so nothing personal is in your files or their history, even if you ever make your copy public. Changes saved before you turn it on keep the old address.
 - **Give Muse one repository only.** When GitHub asks which repositories it may use, choose **Only select repositories** and pick just your copy. That is what makes the approval cards safe to tap: Muse cannot touch anything else.
 - **Expect questions and cards.** Muse asks three short questions about your goal, one question about keeping a diary of what the assistants do, then saves about six files. Each save shows a card to tap **Allow**. Plan on about ten minutes the first time.
 - **After the first session it is faster:** each later session saves a log line or two.
@@ -26,7 +27,7 @@ Use your phone's web browser (or a computer), not the GitHub app. If a button be
 
 1. Make a free account at https://github.com/signup and confirm your email.
 2. Go back to the link you were sent for this page. Press the green **Use this template** button, then **Create a new repository**. Name it, choose **Private**, and press **Create repository**. That copy is yours. Muse cannot do this step for you.
-3. Tell Muse: `Connect my GitHub.` Open the link it gives you, sign in on GitHub and allow it.
+3. Tell Muse: `Connect my GitHub.` Open the link it gives you, sign in on GitHub and allow it. If Muse gives you no link, open its side menu, press **More**, then **Connectors**, and look for GitHub (scroll down; Gmail, Calendar and Drive are listed first).
 4. GitHub now shows a page for the Meta Muse AI app. Under **Repository access** choose **Only select repositories**, press **Select repositories**, tick your new copy and nothing else, then press the green **Save** button at the bottom of the page. Nothing changes until you press Save. The GitHub phone app has no page for this, so stay in the browser. To check or change it later, open https://github.com/settings/installations and press **Configure** next to Meta Muse AI. Muse also offers a **Select repositories** card in the chat that opens the same page.
 5. Tell Muse: `Open my repository NAME, read AGENTS.md and let's start.` Put your copy's name where it says NAME. It will ask you a few yes or no questions before it writes anything.
 6. **Approve each save.** When Muse wants to write to your copy it shows an approval card. Read it first (it should name only your copy), then tap **Allow**. Nothing is saved until you do. Expect about six to ten cards in your first session; that is Muse's own safety check, and it is a good thing. If Muse also asks you to type `Approved`, do that. If a write fails with "policy_denied" or "This action was not performed", you have not approved yet: ask Muse to try again and tap Allow when the card appears. If a write fails with a message about a missing branch, tell Muse: `Use branch main on every write.`
@@ -40,7 +41,7 @@ Never paste a password, code or token into a chat or a file. To disconnect, open
 
 **Other assistants:** with Claude Code or Codex, open your copy on a computer and say `Read AGENTS.md and let's start.` A chat app that cannot connect can still help; see below.
 
-**Honest status:** the connector steps come from Muse's own description of itself plus our own phone taps (screenshots kept). Muse's connector first failed on 2026-12-13 and was connected later that day; we have since run this page twice on a phone and both runs passed. Nobody outside our team has followed it yet. Stuck? Send a screenshot to whoever sent you this.
+**Honest status:** the connector steps come from Muse's own description of itself plus our own phone taps (screenshots kept). Muse's connector first failed on 2026-12-13 and was connected later that day; we have since run this page twice on a phone and both runs passed. The email-privacy setting is GitHub's own and works as described there; we have not yet seen it change what a Muse save shows. Nobody outside our team has followed this page yet. Stuck? Send a screenshot to whoever sent you this.
 
 ## Before you start (two minutes)
 
@@ -48,6 +49,7 @@ Never paste a password, code or token into a chat or a file. To disconnect, open
 - Give the assistant **one repository only**, your own copy. Then every approval it asks you for is safe to tap.
 - Expect about ten minutes the first time: three short questions about your goal, one about keeping a diary of what the assistants do, then about six saves. Some assistants (Muse) show an approval card for each save; read it and tap **Allow**. That is the app's own safety check.
 - You do not need Drive, email or any other plugin. Leave them off for now.
+- On GitHub (Settings, Emails) turn on **Keep my email addresses private** and **Block command line pushes that expose my email**, so your assistants' saves carry a private noreply address, not your own. Details: the setup page.
 - Setup steps for Muse, with the exact buttons: `agents/CARDS.md`.
 
 ## Day zero: get your own copy (no zip needed)

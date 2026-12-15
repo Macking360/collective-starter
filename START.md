@@ -5,7 +5,7 @@ supported. This page is enough for a first session. Then read `CONTEXT.md` (and 
 it has content; an empty one on day one is normal). Order: the owner's goal questions come first (they write and log nothing), then the attestation, then everything else is written. `BOOTSTRAP.md` is the long form; open it only if something here is unclear.
 
 ## First session (do these in order; ask, never assume)
-0. **Start with their goal.** Greet in one line and ask the questions in `01_first-win/CONTEXT.md` (one at a time). This writes and logs nothing, so no yes is needed yet. Keep their answers in the chat.
+0. **Start with their goal.** Greet in one line and, in that same first message, say: "Your memory is the files in this folder, not this chat. If you start a new chat I will read them again." Then ask the questions in `01_first-win/CONTEXT.md` (one at a time). This writes and logs nothing, so no yes is needed yet. Keep their answers in the chat.
 1. **Attestation.** Before you write any file, ask in plain words, for example: "Before I save anything: I'd like to keep a short diary of
    what I do in this folder, and what any other assistant you use does, so you can always see who changed what and when. It stays in
    your own copy and nothing is sent anywhere. Is that OK? If yes, I'll sign it with today's date." Their yes in chat is the signature. **Never assume the yes:** no yes, no signature, and no other log line; wait. In `ATTESTATION.md` change `Signed: [not signed]` to `Signed: the owner (yes in chat)` and `Date: [not signed]` to today's date. Then, once you have your ID and log file (steps 2 and 3), write the attestation line as the first line of your log (`log_check.py` fails otherwise).

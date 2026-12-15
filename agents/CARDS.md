@@ -15,7 +15,8 @@ Checked 14 December 2026. These change often: your own test beats this page.
 
 ## Connecting Muse
 
-1. In Muse, say `Connect my GitHub`, open the link it gives, sign in on GitHub and allow it.
+0. First turn on GitHub's email privacy (Settings, Emails: **Keep my email addresses private** and **Block command line pushes that expose my email**). Muse's saves carry your GitHub name and email; this makes them a private noreply address.
+1. In Muse, say `Connect my GitHub`, open the link it gives, sign in on GitHub and allow it. If Muse gives no link: open its side menu, then **More**, then **Connectors**, and look for GitHub (scroll; the list shows Gmail, Calendar and Drive first).
 2. When GitHub asks, choose **Only select repositories**, pick just your copy, and press the green **Save** button (nothing changes until you do). The GitHub phone app has no page for this; use the browser.
 3. Say `Open my repository NAME, read AGENTS.md and let's start.`
 4. When Muse shows an approval card to save something, read it (it should name only your copy), then tap **Allow**. Until you do, nothing is saved and Muse may report `policy_denied`. If Muse also asks you to type `Approved` first, do that. In our first run it asked every time; in our second, with one up-front yes, it did not.

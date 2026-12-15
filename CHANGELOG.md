@@ -1,5 +1,11 @@
 # Changes
 
+## 0.5.3 (2026-12-15)
+From our own phone tests of Muse (QA runs S1 to S6, the repo round trip and the Decision Desk):
+- The first message now says one plain line: "Your memory is the files in this folder, not this chat. If you start a new chat I will read them again." In a cold test Muse never said where its memory lives or that a new chat starts empty. It is in `START.md` and `BOOTSTRAP.md`.
+- Setup page and Muse card: if Muse gives no GitHub link, open its side menu, then More, then Connectors, and look for GitHub (the list shows Gmail, Calendar and Drive first).
+- Email privacy first: turn on GitHub's Keep my email addresses private and Block command line pushes that expose my email before the first save. In our test a Muse save was recorded under the owner's real name and personal email address; in a repo that is ever made public that would publish both. README, setup page and Muse card. Not yet tested: that the setting changes what a Muse save shows.
+
 ## 0.5.2 (2026-12-14)
 From the second Muse run (one yes up front, 8 saves, 8 cards, no wasted card, no typed "Approved" per save):
 - Ask the owner's time zone once, right after the attestation yes, and keep it in `IDENTITY.md`. In the run, Muse knew the owner was on Vancouver time but logged the chat window's "MST" (-07:00), an hour off.
