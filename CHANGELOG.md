@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.4 (2026-12-15)
+From a Claude Code run on the public 0.5.3 (QA S10) and a re-look at the Muse run before it:
+- Log times use the UTC offset the computer's clock reports. The example lines no longer show `-08:00`, and the 0.5.2 line that told assistants to distrust a chat's "-07:00" for Vancouver is removed: British Columbia now stays on UTC-7 all year, so that label was right and `-08:00` was wrong. In our Muse run every log line was stamped an hour early.
+- If an assistant cannot read a clock it still writes `Z` and "time unknown" rather than guessing.
+
 ## 0.5.3 (2026-12-15)
 From our own phone tests of Muse (QA runs S1 to S6, the repo round trip and the Decision Desk):
 - The first message now says one plain line: "Your memory is the files in this folder, not this chat. If you start a new chat I will read them again." In a cold test Muse never said where its memory lives or that a new chat starts empty. It is in `START.md` and `BOOTSTRAP.md`.

@@ -13,7 +13,7 @@ One line per entry, seven fields separated by ` | ` (never use `|` inside one):
 Working alone? You only ever write one `note` (the attestation), then `request`, `changed`, `ran`, `left` and, for outside actions,
 `claim` and `action`. `handoff` and `done` exist only for when the owner adds a second assistant.
 
-- **time:** with its zone, `2026-12-14T09:05-08:00`. Read it from the computer. If
+- **time:** with its UTC offset, e.g. `2026-12-14T09:05-07:00`. Read the offset from the computer's clock; do not work it out from the zone's name. If
   you cannot, use `T00:00Z` with the date and write "time unknown" in the result.
 - **kind:** `request` (what you were asked), `reply`, `note`, `claim` (about to
   do), `action` (did something outside the repo), `handoff` (target is another
@@ -35,10 +35,10 @@ Collective is a different, shorter thing (see `_config/summary.md` in the starte
 Example:
 
 ```
-- 2026-12-14T09:05-08:00 | muse@work-fb | request | post the week's photo | page | - | drafted, shown to owner
-- 2026-12-14T09:12-08:00 | muse@work-fb | claim | post week 1 photo | page | - | about to post
-- 2026-12-14T09:13-08:00 | muse@work-fb | action | post week 1 photo | page | owner 2026-12-14 09:11 | posted
-- 2026-12-14T09:15-08:00 | muse@work-fb | handoff | count the replies on Friday | claude-code@laptop | - | waiting
+- 2026-12-14T09:05-07:00 | muse@work-fb | request | post the week's photo | page | - | drafted, shown to owner
+- 2026-12-14T09:12-07:00 | muse@work-fb | claim | post week 1 photo | page | - | about to post
+- 2026-12-14T09:13-07:00 | muse@work-fb | action | post week 1 photo | page | owner 2026-12-14 09:11 | posted
+- 2026-12-14T09:15-07:00 | muse@work-fb | handoff | count the replies on Friday | claude-code@laptop | - | waiting
 ```
 
 `python tools/log_check.py` checks every line and rebuilds `TIMELINE.md`.
