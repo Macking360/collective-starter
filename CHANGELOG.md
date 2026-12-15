@@ -1,5 +1,20 @@
 # Changes
 
+## 0.5.2 (2026-12-14)
+From the second Muse run (one yes up front, 8 saves, 8 cards, no wasted card, no typed "Approved" per save):
+- Ask the owner's time zone once, right after the attestation yes, and keep it in `IDENTITY.md`. In the run, Muse knew the owner was on Vancouver time but logged the chat window's "MST" (-07:00), an hour off.
+- The register template in `START.md` now matches the `REGISTER.md` header.
+- `BOOTSTRAP.md` (the long form) still carried the old vague attestation ask; it now matches `START.md`, and also says to ask the time zone once, tell the owner the save list once, and pass the branch on connector writes.
+- Setup page: the exact GitHub steps for Muse (Only select repositories, pick your copy, press Save), where to check or undo it later (github.com/settings/installations), and that the GitHub phone app has no page for it. From the owner's phone screenshots of 2026-12-13.
+- `agents/CARDS.md`: both runs recorded; Muse cannot run `log_check.py`, so run it on a computer or ask Claude Code or Codex.
+## 0.5.1 (2026-12-14)
+From the first full run with Muse on a phone (all steps passed; 8 saves took 10 approval cards):
+- The attestation ask is plain words: a short diary of what the assistants do, kept in your own copy, nothing sent anywhere.
+- The assistant tells the owner once, up front, which files it will save and that an app's approval card per save is the app's own safety check. No typed "Approved" before every save from our side.
+- Muse must pass `branch: main` on every write (a write without it failed and wasted an approval). Log lines are batched into a few saves; the attestation line stays first.
+- README and setup page: a "before you start" section (one repository only, what to expect, other connectors not needed).
+- Contradictions Muse found are fixed: "skip anything needing GitHub" now means outside actions; the register template asks how you reach the folder; `AGENTS.md` points to `START.md` first; a report may be followed by one final log save; ask the owner's time zone once, or write "time unknown".
+- The word "receipts": ask once which kind the owner means.
 ## 0.5.0 (2026-12-13)
 - `agents/PREFLIGHT.md`: one page every assistant runs. Know your limits (route, write, read back, tool calls per reply, schedule), check before each operation, read back after, and a next-reply check where the assistant looks back at its own last reply and corrects a slip. Works for an assistant that can only do one thing per reply.
 - Clearer attestation wording and the rule that the attestation line comes first in the log; routine read-backs may wait until the end of the session for an assistant that does one thing per reply.

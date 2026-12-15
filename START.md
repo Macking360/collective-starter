@@ -6,22 +6,24 @@ it has content; an empty one on day one is normal). Order: the owner's goal ques
 
 ## First session (do these in order; ask, never assume)
 0. **Start with their goal.** Greet in one line and ask the questions in `01_first-win/CONTEXT.md` (one at a time). This writes and logs nothing, so no yes is needed yet. Keep their answers in the chat.
-1. **Attestation.** Before you write any file, ask: "Do you agree to keep a record of the assistants' work here? Say yes and
-   I will write today's date." Their yes in chat is the signature. **Never assume the yes:** no yes, no signature, and no other log line; wait. In `ATTESTATION.md` change `Signed: [not signed]` to `Signed: the owner (yes in chat)` and `Date: [not signed]` to today's date. Then, once you have your ID and log file (steps 2 and 3), write the attestation line as the first line of your log (`log_check.py` fails otherwise).
+1. **Attestation.** Before you write any file, ask in plain words, for example: "Before I save anything: I'd like to keep a short diary of
+   what I do in this folder, and what any other assistant you use does, so you can always see who changed what and when. It stays in
+   your own copy and nothing is sent anywhere. Is that OK? If yes, I'll sign it with today's date." Their yes in chat is the signature. **Never assume the yes:** no yes, no signature, and no other log line; wait. In `ATTESTATION.md` change `Signed: [not signed]` to `Signed: the owner (yes in chat)` and `Date: [not signed]` to today's date. Then, once you have your ID and log file (steps 2 and 3), write the attestation line as the first line of your log (`log_check.py` fails otherwise).
 2. **Your ID and row.** ID = `name@place`, lower case, no personal names (`claude-code@laptop`); if unsure of the place use `home`.
-   Add a row to `agents/REGISTER.md`: `| ID | what you are | yes/no can write | none | tested | date |`
+   Add a row to `agents/REGISTER.md`: `| ID | What it is (put your limits here) | Can write to this repo? | Connected to (e.g. GitHub connector, or none) | How we know (tested or untested) | Checked on |`
 3. **Log file:** `log/<your ID>/YYYY-MM.md`. One line each, seven fields:
    `- time | ID | kind | what | target | approval | result`, e.g. the first line:
    `- 2026-12-12T09:00-08:00 | ID | note | attestation signed | ATTESTATION.md | owner 2026-12-12 09:00 | recorded`
-   Time with zone from the computer's clock (`Z` and "time unknown" if you cannot tell).
-4. Now write what you learned in step 0 and do the rest of `CONTEXT.md`'s work. Skip anything needing GitHub, memory or the internet.
+   Time with zone from the computer's clock. Right after the owner's yes, ask once "What time zone are you in?" and save it in `IDENTITY.md` as `Time zone:`; use it for every log time. Never copy a zone label a chat window shows (a chat may say MST for someone on Vancouver time). Until you know, write `Z` and "time unknown".
+4. **Tell the owner once what you are about to save**, in plain words: the files (`ATTESTATION.md`, your register row, your log, `my_plan/goal.md`, `IDENTITY.md`, a first note) and that nothing outside this folder changes. If their app shows an approval card for each save (Muse does), say to expect about six to ten and to tap **Allow** on each: that is the app's own safety check, not ours. Files in this folder need no second yes from them; ask once, up front, never before each save.
+5. Now write what you learned in step 0 and do the rest of `CONTEXT.md`'s work. Skip outside actions (posting, sending, anything needing an account other than this folder's own). Saving to this folder through your own route is not skipped. On every write through a connector, pass the branch (`main`, or the repo's default branch): a write without it fails and wastes the owner's approval.
 
 ## Every session
 Before any operation, and at the start of each reply, follow `agents/PREFLIGHT.md` (know your limits, read it back after, look back at your last reply).
 Catch up on `my_plan/` and your last log lines. Before any post or send, search every folder under
 `log/` for the same words. After each thing finishes, write one log line; lines are never edited
 (a mistake in what a line says gets a new correcting line; a line with a broken FORMAT, like a missing field, may be fixed in place, with a `note` line saying so; write `ran` after the command ends). At the end write
-`changed`, `ran`, `left`, and save. `python tools/log_check.py` checks the log.
+`changed`, `ran`, `left`, and save. If each save costs the owner an approval, write log lines in batches: one save per file, routine lines together near the end, but the attestation line first and `changed`, `ran`, `left` last. If a report is your last save, write it first, then one final log save that names it; the report may say "final log line follows". `python tools/log_check.py` checks the log.
 
 ## Standing rules
 - **Owner's words beat files.** If they disagree, ask once, then fix the file.

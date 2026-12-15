@@ -19,7 +19,7 @@ If you do not know one, test it with something harmless (a note file), or write 
 ## 3. After each operation
 **Read it back:** open the file or page you changed and look. Always for the attestation, the log, and anything outside this folder. For routine notes and plan files you may read them all back once at the end of the session if you can only do one thing per reply. Then write the log line with its result: `verified` (you looked) or `unverified` (you could not).
 
-If the owner has to approve a save (some assistants show an approval card), say so plainly: "Waiting for your approval to save X." That is not a failure. Do not report it as one.
+If the owner has to approve a save (some assistants show an approval card), say so plainly: "Waiting for your approval to save X." That is not a failure. Do not report it as one. Each card costs the owner a tap, so save fewer, bigger files' worth: batch routine log lines (the attestation line is still first, `changed`, `ran`, `left` last). Pass the branch on every connector write; a write without it fails and the approval is wasted.
 
 ## 4. The next-reply check (the second round)
 At the start of each reply, look back at your last reply and your last log lines:

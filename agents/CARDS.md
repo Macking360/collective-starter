@@ -1,10 +1,10 @@
 # What each AI can do with your repo
 
-Checked 13 December 2026. These change often: your own test beats this page.
+Checked 14 December 2026. These change often: your own test beats this page.
 
 | AI | Your repo | How we know | Good for here |
 |---|---|---|---|
-| **Muse** (Meta) | Read and write through its GitHub connector, limited to the one repo you pick. Each save needs you to reply **Approved** to its approval card. A deploy key does not work from Muse's network (git over SSH is blocked). | Tested on the author's own setup, 13 December 2026 (read, then write after approval). Tool calls per reply and scheduled runs: not yet tested | Facebook and Instagram work you ask for; keeping the log |
+| **Muse** (Meta) | Read and write through its GitHub connector, limited to the one repo you pick. Every save shows an approval card: read it and tap **Allow** (Muse's own safety check). Expect about six to ten cards in a first session. Muse must be told to pass `branch: main` on each write, or the write fails. A deploy key does not work from Muse's network (git over SSH is blocked). | Two full first sessions run by the author on a phone, 14 December 2026. First: 8 saves took 10 cards (one write failed on a missing branch) plus 9 typed "Approved". Second, after the folder changed: one up-front yes, 8 saves, 8 cards, no wasted card, no typed "Approved" per save. Muse cannot run `tools/log_check.py` (connector only): run it on a computer, or ask Claude Code or Codex to. Several tool calls per reply and scheduled runs: Muse says yes, not tested by us | Facebook and Instagram work you ask for; keeping the log |
 | **Claude Code** (Anthropic) | Read and write, on a computer | Tested on the author's setup | Building files, checks, filing other agents' lines |
 | **Codex** (OpenAI) | Read and write, on a computer or by pull request | Used on the author's setup | Same as above |
 | **ChatGPT** chat app | Reads and searches; pushing goes through Codex | [OpenAI help](https://help.openai.com/articles/11145903); an author note records one successful write, route not recorded | Thinking, drafting, review |
@@ -16,9 +16,10 @@ Checked 13 December 2026. These change often: your own test beats this page.
 ## Connecting Muse
 
 1. In Muse, say `Connect my GitHub`, open the link it gives, sign in on GitHub and allow it.
-2. When GitHub asks, choose **Only select repositories** and pick just your copy.
+2. When GitHub asks, choose **Only select repositories**, pick just your copy, and press the green **Save** button (nothing changes until you do). The GitHub phone app has no page for this; use the browser.
 3. Say `Open my repository NAME, read AGENTS.md and let's start.`
-4. When Muse shows an approval card to save something, read it, then reply **Approved** in the Muse chat. Until you do, nothing is saved and Muse may report `policy_denied`.
+4. When Muse shows an approval card to save something, read it (it should name only your copy), then tap **Allow**. Until you do, nothing is saved and Muse may report `policy_denied`. If Muse also asks you to type `Approved` first, do that. In our first run it asked every time; in our second, with one up-front yes, it did not.
+5. Expect about six to ten cards in your first session. Muse writes the log in a few batches, not after every line, to keep the number down.
 
 If the connector will not connect, do not fall back to a deploy key from Muse: its network blocks git over SSH.
 
