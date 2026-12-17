@@ -1,5 +1,9 @@
 # Changes
 
+## 0.5.5 (2026-12-17)
+- New `ICM.md` at the root: one page on how the workspace works (router, numbered stage folders with contracts, rules, log, register, weekly review) and how to use it with any assistant, with credit to the method's authors (Jake Van Clief and David McDermott) and a not-affiliated note. Written by Muse, filed by Claude Code because Muse's GitHub connector could not reach this repository (403).
+- `README.md` links it near the top.
+
 ## 0.5.4 (2026-12-15)
 From a Claude Code run on the public 0.5.3 (QA S10) and a re-look at the Muse run before it:
 - Log times use the UTC offset the computer's clock reports. The example lines no longer show `-08:00`, and the 0.5.2 line that told assistants to distrust a chat's "-07:00" for Vancouver is removed: British Columbia now stays on UTC-7 all year, so that label was right and `-08:00` was wrong. In our Muse run every log line was stamped an hour early.

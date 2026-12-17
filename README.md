@@ -4,6 +4,8 @@
 
 Bring your own AI. Keep your own memory.
 
+How this workspace works: [ICM.md](ICM.md)
+
 Your own folder that you and your assistant work from. Use any assistant: the memory lives in your files, not in their app. It remembers your goal and what got done, so a closed chat loses nothing and you can switch assistants without starting over.
 
 **Check it yourself:** ask your assistant what you finished last month. If it cannot say, that is what this folder is for.
