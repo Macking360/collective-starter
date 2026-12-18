@@ -1,5 +1,11 @@
 # Changes
 
+## 0.5.6 (2026-12-17)
+From a Grok run on one repository (QA, 17 December 2026) and a look at how an assistant describes this repo to a stranger:
+- `README.md`: an "At a glance" block near the top (what it is, who it is for and not for, cost, what it works with, who sees your files, setup time, how far it has been tested) so a person or an assistant can state the facts in a few lines. The weak spot (the setup taps) is named, not hidden. New bullet in "Before you start": after connecting any assistant, check what it can reach, and expect saves under your own name.
+- `agents/CARDS.md`: the Grok row now says what was tested (reads and writes on one repository; a repository that was not installed was not reachable; writes only when asked; commits carry the owner's name and are unsigned; it did not register itself until asked), and there is a "Connecting Grok" section. Installing the Grok app on GitHub does not connect it: Grok has its own Connect step. Grok's GitHub app asks GitHub for wide permissions that cannot be narrowed, so one repository only matters.
+- New rule 18 in `_config/rules.md`, and a line in `START.md` and `BOOTSTRAP.md`: a connector's saves are recorded under the owner's name, so start each commit message with `log: <your ID>:` and register yourself in `agents/REGISTER.md` before your first log line, even if you are asked for just one line.
+
 ## 0.5.5 (2026-12-17)
 - New `ICM.md` at the root: one page on how the workspace works (router, numbered stage folders with contracts, rules, log, register, weekly review) and how to use it with any assistant, with credit to the method's authors (Jake Van Clief and David McDermott) and a not-affiliated note. Written by Muse, filed by Claude Code because Muse's GitHub connector could not reach this repository (403).
 - `README.md` links it near the top.

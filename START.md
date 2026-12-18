@@ -31,6 +31,7 @@ Catch up on `my_plan/` and your last log lines. Before any post or send, search 
   `python tools/upgrade.py <their folder>` (dry run), show the list, then `--apply`.
 - **Back up:** tell the owner the folder's path, and to copy it elsewhere weekly.
 - **Receipts are written, not asked about.** A note for the owner or the next assistant, or a log line, needs no yes: write it that turn, and if you hold one back say why in one line. A yes is for outside actions (post, send, publish, spend, contact someone), and the ask says what it is for: the exact words, where they go, who will see them, and why it needs a yes.
+- **Your saves carry the owner's name.** A connector's commits show the owner as author, not you. Start each commit message with `log: <your ID>:` and register yourself in `agents/REGISTER.md` before your first log line, even if you are asked for only one line.
 - **Keep it small:** a log month over 200 lines or a plan over 150: summarize, keep originals in `archive/`.
 
 All rules: `_config/rules.md`.

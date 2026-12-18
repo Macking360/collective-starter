@@ -61,10 +61,13 @@ The owner can read, change or delete this entry at any time.
    scripts, `python tools/log_check.py` lists them in `TIMELINE.md`.
 3. Update your register row if a connector was added or lost.
 4. Do the work. Write one log line as each thing happens (`log/README.md`).
-5. Before an action outside the repo, search the log: if it was already done or
+5. Your saves through a connector carry the owner's name, so start each commit message with
+   `log: <your ID>:` and register yourself in `agents/REGISTER.md` before your first log line, even
+   if you are asked for only one line.
+6. Before an action outside the repo, search the log: if it was already done or
    claimed, stop and say so. Otherwise, if a person has asked or told you to,
    write `claim`, do it, write `action`.
-6. At the end of every session, without being asked, write your last log lines (`changed`, `ran`,
+7. At the end of every session, without being asked, write your last log lines (`changed`, `ran`,
    `left`) and save the files you changed. If this folder is a GitHub repo that the owner syncs,
    commit and push your own log folder and those files; never force. If you cannot push, say so:
    unpushed work is not done. On a folder that is only on this computer, the log stays here and
