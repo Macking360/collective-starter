@@ -15,7 +15,7 @@ Checked 14 December 2026 (the Grok row and its section: 17 December 2026). These
 
 ## Connecting Muse
 
-0. First turn on GitHub's email privacy (Settings, Emails: **Keep my email addresses private** and **Block command line pushes that expose my email**). Muse's saves carry your GitHub name and email; this makes them a private noreply address.
+0. First lock your GitHub account with two-factor sign-in (Settings, Password and authentication), then turn on GitHub's email privacy (Settings, Emails: **Keep my email addresses private** and **Block command line pushes that expose my email**). Muse's saves carry your GitHub name and email; this makes them a private noreply address.
 1. In Muse, say `Connect my GitHub`, open the link it gives, sign in on GitHub and allow it. If Muse gives no link: open its side menu, then **More**, then **Connectors**, and look for GitHub (scroll; the list shows Gmail, Calendar and Drive first).
 2. When GitHub asks, choose **Only select repositories**, pick just your copy, and press the green **Save** button (nothing changes until you do). The GitHub phone app has no page for this; use the browser.
 3. Say `Open my repository NAME, read AGENTS.md and let's start.`

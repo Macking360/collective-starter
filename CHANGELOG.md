@@ -1,5 +1,12 @@
 # Changes
 
+## 0.5.7 (2026-12-18)
+From the owner's steer: set-up has to be sequenced so the account is safe before an assistant is connected.
+- `README.md`, "Set it up with Muse, in this order": make the GitHub account (Continue with Google or email, confirm the email), lock it with two-factor sign-in and save the recovery codes, turn on email privacy, then make your copy, then connect. Nine steps instead of seven. A "Why this order" paragraph says who does what: the person signs in, does the second step and taps every Allow; the assistant guides and never needs a password or a code. It says plainly that we have not tested Muse opening GitHub's pages for the person.
+- Setup time is quoted one way everywhere and split: about two minutes to make your copy (the owner's estimate), a few minutes for the account, then the first session. No total is promised.
+- `FAQ.md` (new): vetted answers, including signing in with Google, why to lock the account first, how to check and remove an assistant's access, and whose name shows on saves. Linked from the README and `CONTEXT.md`.
+- `agents/CARDS.md`: Muse step 0 now starts with the two-factor step.
+
 ## 0.5.6 (2026-12-17)
 From a Grok run on one repository (QA, 17 December 2026) and a look at how an assistant describes this repo to a stranger:
 - `README.md`: an "At a glance" block near the top (what it is, who it is for and not for, cost, what it works with, who sees your files, setup time, how far it has been tested) so a person or an assistant can state the facts in a few lines. The weak spot (the setup taps) is named, not hidden. New bullet in "Before you start": after connecting any assistant, check what it can reach, and expect saves under your own name.
