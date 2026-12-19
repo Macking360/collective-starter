@@ -85,6 +85,8 @@ Assistant: answer from this page in plain words, then stop. If the question is n
 ## When something goes wrong
 **My assistant forgot everything.** Your memory is the files, not the chat. Ask it to read your folder (start with `CONTEXT.md`) and carry on.
 
+**My assistant could not save. Is the work lost?** No. It should hand you the work as a download, with steps to add it, without being asked; if it does not, ask. Unzip it, open your copy on github.com, press **Add file**, then **Upload files**. If a file already exists there, add only the new lines instead of uploading over it. Until you can see it on GitHub, treat it as not saved.
+
 **The log check fails, or my assistant cannot run it.** `tools/log_check.py` is a small Python script that checks the log's format and lists who did what. If your assistant cannot run it, run it on a computer, or ask an assistant that can run files, such as Claude Code or Codex. A failed check names the line to fix; nothing else depends on it. One common message is that an assistant is not in `agents/REGISTER.md`: ask that assistant to add its row.
 
 **The times in my log are wrong.** The Starter uses the time offset your computer's clock reports. Tell your assistant your time zone and ask it to correct the lines it wrote.

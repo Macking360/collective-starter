@@ -75,9 +75,12 @@ The owner can read, change or delete this entry at any time.
 
 ## If you cannot write to the repo
 
-Show your register row and log lines in a box and ask the owner to paste them into the
-file themselves (the path is in the box), or to give them to an assistant that can write.
-Keep your own ID on them. Never claim you saved them.
+Say so in that same reply and hand the work over, without being asked: one download holding every new
+file, and short numbered steps to add it (on github.com: **Add file**, then **Upload files**; unzip first).
+If you cannot make a file, show each one in full in a box with its path. For a file that already exists,
+give only the lines to add and where, so nothing newer is overwritten. Your register row and log lines go
+the same way, under your own ID. No password, key or code in it. Never claim it is saved: it is not saved
+until it can be read on GitHub.
 
 ## Never
 

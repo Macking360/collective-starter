@@ -1,5 +1,9 @@
 # Changes
 
+## 0.5.9 (2026-12-18)
+From a real case: an assistant's save to GitHub failed, it handed the work over as a download, and another assistant added it.
+- `BOOTSTRAP.md`, rule 16 and `FAQ.md`: if an assistant cannot save, it hands you the work in the same reply, without being asked, with steps to add it. Nothing counts as saved until it can be read on GitHub.
+
 ## 0.5.8 (2026-12-18)
 From a Muse test with two GitHub accounts, where the second account had allowed the app but not installed it:
 - Setup step, `agents/CARDS.md` and `FAQ.md`: the green button says **Install** the first time and **Save** later (we had written only Save). Signing in and allowing is not enough: without that press the assistant cannot open the copy and may report "404 not found".
