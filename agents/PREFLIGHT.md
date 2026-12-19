@@ -10,6 +10,8 @@ Find out. Do not assume. Then write it in your row in `REGISTER.md` (in "What it
 - **Can you run on your own** (a schedule), or only when the owner messages you?
 If you do not know one, test it with something harmless (a note file), or write `unknown`. `agents/CARDS.md` says what other assistants have shown; your own test beats it.
 
+**Check your limits again** (a) in your first reply of every new chat, by reading your row in `REGISTER.md`; (b) when a tool call fails or behaves differently from your row; (c) when the owner mentions an app update, a new connector or a new permission; (d) at each weekly review, in one line.
+
 ## 2. Before each operation
 1. **Already done?** Search every folder under `log/` for the same words.
 2. **Outside action** (post, send, publish, spend, contact someone)? Then you need the owner's yes, and the ask names the exact words, where they go, who sees them and why it needs a yes.
@@ -26,5 +28,11 @@ At the start of each reply, look back at your last reply and your last log lines
 - Did everything you said you did have a log line and a read-back?
 - Did you state anything as fact that you did not actually see?
 - Did a tool call you expected to run come back missing or failed?
+
+Also ask two more questions:
+- **Rules.** Did my last reply stay inside every written rule for this work (a scope note, an "only do X" line, the owner's last instruction, the approval rules)? If I went outside one, say so.
+- **Limits.** Is anything I rely on different from my row in `REGISTER.md` today: how I reach this folder, whether I can write and read back, how many calls I can run in one reply, whether I can run on a schedule, how approval cards behave, a connector's permission (Ask, Deny or Allow)? If it is different, say `Check: my limits changed: <what>`, update my row, write a `drift` line in the log, and offer (owner's yes) to mention it in the next summary.
+
+In your first reply of a new chat, name the last log line you read (its date and what it says), so a memory that is out of date shows at once.
 
 Found a gap? Fix it first, in one line starting with `Check:`, and write a `check` log line saying what you caught and what you did. Found nothing? Say nothing and carry on. This is how an assistant that can only do one thing at a time still gets caught when it slips.

@@ -53,6 +53,8 @@ Assistant: answer from this page in plain words, then stop. If the question is n
 
 **Why does Muse keep showing Allow cards?** Each time it saves a file in your copy, Muse's app shows a card to tap **Allow**. That is the app's own safety check. Muse itself says to expect about six to ten the first time. After that it is usually one or two.
 
+**Why does Muse ask me to approve every save, and can I turn it off?** In Muse, writes are set to Ask, and the only other choice is Deny. There is no way to turn the cards off. It is the app's own safety rule. See `SAFETY.md` for how to make each approval low-stakes.
+
 **What files does it save?** Your attestation, your assistant's register row and log, your goal, a short identity note and a first note. Nothing outside your copy changes.
 
 **It asked what time zone I am in. Why?** So log times are right. The log stamps each line with the time offset your computer's clock reports, and your time zone is saved once in `IDENTITY.md`.
@@ -66,9 +68,13 @@ Assistant: answer from this page in plain words, then stop. If the question is n
 
 **I use Muse's Goals tab. Does it count?** In our tests, Muse says the Goals tab inside Muse is a separate list from your folder. Other assistants and GitHub cannot see it, and nothing copies between them on its own. Your folder is your record: tell your assistant your goals in chat and it writes them in `my_plan/goal.md`.
 
-**Do I need the other screens in Muse?** No. The Starter works with a plain chat and your folder.
+**Do I need the other screens in Muse?** No. If you use them, your assistant can copy new entries into your folder with your yes (see `agents/NATIVE-SURFACES.md`). The Starter works with a plain chat and your folder. The extra screens are optional.
 
 **Can more than one assistant use my folder?** Yes. Each one gets its own row in your register and its own log, so you can see who did what.
+
+**How do I keep my work safe?** Open `SAFETY.md`. Your assistant will also offer one protection at a time when it starts to matter.
+
+**How do I undo a save?** Every save is recorded. Tell your assistant "undo the last save", and check the result.
 
 ## Weekly review
 **What is the weekly review?** A short look back each week: what you planned and what got done. Your assistant helps you do it from your folder.

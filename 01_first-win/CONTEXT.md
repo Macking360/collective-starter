@@ -8,6 +8,6 @@
 3. Do one of those actions now, if it needs no account and no one else's permission (a one-line offer, a first draft, a checklist).
 4. Fill in `../IDENTITY.md`.
 
-**Writes:** `output/note-YYYY-MM-DD.md`: what was done and the single next action.
+**Writes:** `output/note-YYYY-MM-DD.md`: what was done and the single next action. Also `../my_plan/goal.md` (step 2) and `../IDENTITY.md` (step 4).
 
 **Owner checks:** is the goal in your words, and can you do the next action this week?

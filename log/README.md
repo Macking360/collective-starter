@@ -2,6 +2,7 @@
 
 One folder per agent, one file per month: `log/muse@work-fb/2026-12.md`.
 Write only in your own folder, so two agents never overwrite each other.
+`log/DECISIONS.md` is the one shared file: one line for each change to the rules, the map or a folder's `CONTEXT.md` (rule 23). Add at the bottom; never edit an old line.
 Add lines at the bottom. Never edit an old line's meaning; write a new one that corrects it. A line with a broken format (missing field, bad time) may be fixed in place; add a `note` saying which line you fixed.
 
 One line per entry, seven fields separated by ` | ` (never use `|` inside one):
@@ -17,7 +18,7 @@ Working alone? You only ever write one `note` (the attestation), then `request`,
   you cannot, use `T00:00Z` with the date and write "time unknown" in the result.
 - **kind:** `request` (what you were asked), `reply`, `note`, `claim` (about to
   do), `action` (did something outside the repo), `handoff` (target is another
-  agent's ID), `done` (finished a handoff; repeat its "what"), `check` (you looked back at your own last reply, found a gap or an unverified claim, and say what you did; see `agents/PREFLIGHT.md`)
+  agent's ID), `done` (finished a handoff; repeat its "what"), `check` (you looked back at your own last reply, found a gap or an unverified claim, and say what you did; see `agents/PREFLIGHT.md`), `drift` (something you rely on changed: how you reach the folder, what you can do, a permission)
 - **approval:** who asked or told you, and when. Required for `action`; otherwise `-`
 
 For a session on the owner's own computer, also write these, so the owner can see afterwards

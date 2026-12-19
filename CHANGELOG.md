@@ -1,5 +1,19 @@
 # Changes
 
+## 0.6.0 (2026-12-19)
+- New `agents/NATIVE-SURFACES.md`: your folder is the record, the app's own lists are views. With your yes the assistant copies new entries into the folder, and never changes the app.
+- New `SAFETY.md`: GitHub protections, each offered at the moment it matters, marked "we tested" or "GitHub offers this". Says plainly that Muse approval cards cannot be turned off.
+- `agents/PREFLIGHT.md`: the next-reply check also asks whether the last reply stayed inside the written rules and whether the assistant's limits changed. Limits are re-checked at each new chat, when a tool behaves differently, and at the weekly review.
+- Rules 19 and 20 in `_config/rules.md`. `CONTEXT.md` points to both new files.
+- `FAQ.md`: answers on approval cards, keeping work safe and undoing a save.
+- Rules 21 to 25 in `_config/rules.md`, so the folder stays in good shape as it grows: keep the map true, fix the source of a repeated correction, a decision line for every rule change, grow slowly, move files with a signpost.
+- New `_templates/stage-CONTEXT.md`: the shape for a new numbered folder (reads, does, writes, checks, owner checks, what to do if something is missing). `CONTEXT.md` points to it.
+- New `tools/map_check.py`: checks that the map, the folders and the files they name agree, and that no file is over its size.
+- `01_first-win` and `02_weekly-review` now list every file they write. `agents/PREFLIGHT.md`: the first reply of a new chat names the last log line read. `log/README.md` names `log/DECISIONS.md`.
+- `tools/upgrade.py`: a numbered folder's `CONTEXT.md` is now kept like the map (new copy saved as `.new`), so your own fixes are not undone, and `log/README.md` is updated like other starter files.
+- `tools/log_check.py` and `log/README.md`: the `drift` entry the new limits check asks for is now accepted.
+- Tested on the phone with Muse before release: the first session and the weekly review now ask about the app's own goals screen (before, nothing on either path pointed to `agents/NATIVE-SURFACES.md`, so the question was not asked). Setup now says to start saving without waiting for a reply, and to check the file path on approval cards. Rule 21's size limit now says `.md` files, matching `tools/map_check.py`: read by eye, the old words counted `LICENSE` as too long.
+
 ## 0.5.9 (2026-12-18)
 From a real case: an assistant's save to GitHub failed, it handed the work over as a download, and another assistant added it.
 - `BOOTSTRAP.md`, rule 16 and `FAQ.md`: if an assistant cannot save, it hands you the work in the same reply, without being asked, with steps to add it. Nothing counts as saved until it can be read on GitHub.

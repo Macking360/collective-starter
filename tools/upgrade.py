@@ -4,14 +4,16 @@
     python tools/upgrade.py <your-live-folder> --apply    does it
 
 Run it from the NEWER folder. Three kinds of file:
-  owner    my_plan/, log/, archive/, output/ folders, IDENTITY.md, ATTESTATION.md,
-           agents/REGISTER.md, and any file you added: never touched.
-  shared   CONTEXT.md and _config/rules.md (owners edit them on purpose): never
+  owner    my_plan/, log/ (not log/README.md), archive/, output/ folders, IDENTITY.md,
+           ATTESTATION.md, agents/REGISTER.md, and any file you added: never touched.
+  shared   CONTEXT.md, each numbered folder's CONTEXT.md and _config/rules.md (owners
+           edit them on purpose): never
            overwritten; the new copy is saved beside yours as <name>.new to compare.
   starter  everything else (instructions, tools, add-on packs): updated if different, after
            the old copy is saved in archive/pre-upgrade-<old>-to-<new>/.
 """
 
+import re
 import shutil
 import subprocess
 import sys
@@ -25,9 +27,12 @@ SKIP = {".git", "__pycache__"}
 
 
 def kind(rel):
+    if rel == "log/README.md":
+        return "starter"
     if rel in OWNER_FILES or rel.startswith(OWNER_DIRS) or "/my_plan/" in rel or "/output/" in rel:
         return "owner"
-    return "shared" if rel in SHARED else "starter"
+    stage = re.fullmatch(r"\d\d_[^/]+/CONTEXT\.md", rel)
+    return "shared" if rel in SHARED or stage else "starter"
 
 
 def same(a, b):
