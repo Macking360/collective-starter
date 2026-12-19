@@ -32,7 +32,7 @@ Assistant: answer from this page in plain words, then stop. If the question is n
 **Why Private?** Your goals and your diary of what your assistants did are yours. Private means only you, and anyone you invite, can see them.
 
 ## Connecting your assistant
-**My assistant says it cannot see my folder. What now?** Connect it to GitHub and, when GitHub asks which repositories it may use, choose **Only select repositories** and pick just your copy. Then ask your assistant to open one file from your copy. A connector that exists is not always a linked one.
+**My assistant says it cannot see my folder. What now?** Connect it to GitHub and, when GitHub asks which repositories it may use, choose **Only select repositories**, pick just your copy, and press **Install** (or **Save** if it was installed before). Signing in and allowing alone does not give it access, and it may report a file as not found (404). If you have two GitHub accounts, say which one to use. Then ask your assistant to open one file from your copy. A connector that exists is not always a linked one.
 
 **I installed the app on GitHub but my assistant says GitHub is not connected.** Some assistants (Grok, in our test) need a second step inside their own settings: Settings, Connect apps, GitHub, **Connect**. Installing on GitHub alone does not connect them.
 

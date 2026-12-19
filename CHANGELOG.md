@@ -1,5 +1,10 @@
 # Changes
 
+## 0.5.8 (2026-12-18)
+From a Muse test with two GitHub accounts, where the second account had allowed the app but not installed it:
+- Setup step, `agents/CARDS.md` and `FAQ.md`: the green button says **Install** the first time and **Save** later (we had written only Save). Signing in and allowing is not enough: without that press the assistant cannot open the copy and may report "404 not found".
+- If two GitHub accounts are connected, say which one to use. In our test Muse stopped and did not guess when none was named.
+
 ## 0.5.7 (2026-12-18)
 From the owner's steer: set-up has to be sequenced so the account is safe before an assistant is connected.
 - `README.md`, "Set it up with Muse, in this order": make the GitHub account (Continue with Google or email, confirm the email), lock it with two-factor sign-in and save the recovery codes, turn on email privacy, then make your copy, then connect. Nine steps instead of seven. A "Why this order" paragraph says who does what: the person signs in, does the second step and taps every Allow; the assistant guides and never needs a password or a code. It says plainly that we have not tested Muse opening GitHub's pages for the person.
