@@ -1,5 +1,11 @@
 # Changes
 
+## 0.6.1 (2026-12-19)
+- `agents/CARDS.md`, Grok: it shows no approval card and saves without asking again after your yes. The earlier line, that it showed its exact line and waited, did not hold on 19 December.
+- `agents/CARDS.md`, Gemini app: it cannot save, and in our test could not read a repo link or a ZIP. You paste the text it gives you.
+- `START.md`: what will be saved is now said before the first save, in the same message as the time zone question, because Muse skipped it in a test run.
+- `SAFETY.md`: the approval card note now covers Grok.
+
 ## 0.6.0 (2026-12-19)
 - New `agents/NATIVE-SURFACES.md`: your folder is the record, the app's own lists are views. With your yes the assistant copies new entries into the folder, and never changes the app.
 - New `SAFETY.md`: GitHub protections, each offered at the moment it matters, marked "we tested" or "GitHub offers this". Says plainly that Muse approval cards cannot be turned off.

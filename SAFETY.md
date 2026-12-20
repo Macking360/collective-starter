@@ -17,4 +17,4 @@ Your assistant offers **one** of these at the moment it starts to matter. You ca
 | When you want to undo | Every save can be reversed | Tell your assistant "undo the last save" | Works in git; we have not run it as a test yet |
 
 ## About approval cards
-Some apps ask you to approve each save. In Muse, writes are set to **Ask** and the only other choice is **Deny**. You cannot turn the cards off. This is the app's rule, not a fault in your folder. The protections above, and a second copy, make a wrong save easy to fix: you can undo it.
+Some apps ask you to approve each save. In Muse, writes are set to **Ask** and the only other choice is **Deny**. You cannot turn the cards off. This is the app's rule, not a fault in your folder. Grok is the opposite: in our test (19 December 2026) it showed no card, so your yes in chat is the only check before it saves. The protections above, and a second copy, make a wrong save easy to fix: you can undo it.
