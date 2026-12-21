@@ -2,6 +2,7 @@
 
 One folder per agent, one file per month: `log/muse@work-fb/2026-12.md`.
 Write only in your own folder, so two agents never overwrite each other.
+`log/POSTED.md` is the other shared file: one row for everything that went out, added by whoever was there when it did (rule 26, `python tools/posted.py`).
 `log/DECISIONS.md` is the one shared file: one line for each change to the rules, the map or a folder's `CONTEXT.md` (rule 23). Add at the bottom; never edit an old line.
 Add lines at the bottom. Never edit an old line's meaning; write a new one that corrects it. A line with a broken format (missing field, bad time) may be fixed in place; add a `note` saying which line you fixed.
 

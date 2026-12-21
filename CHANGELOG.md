@@ -1,5 +1,11 @@
 # Changes
 
+## 0.6.2 (2026-12-20)
+From a real case: a video was posted by hand from the phone, and the assistant that was meant to post it did not know and was still waiting to.
+- New `log/POSTED.md`: one shared list of what has gone out, a row per item per place, added by whoever was there, including when the owner tapped the last button.
+- New `tools/posted.py`: `check` before posting (exit 1 with `STOP` means already out; 2 or 3 means the check failed, look at the place yourself), `add` right after, `list`. A broken check never looks like "already posted".
+- Rule 26 in `_config/rules.md`; `AGENTS.md` and `log/README.md` point to it. The place itself wins over the list.
+
 ## 0.6.1 (2026-12-19)
 - `agents/CARDS.md`, Grok: it shows no approval card and saves without asking again after your yes. The earlier line, that it showed its exact line and waited, did not hold on 19 December.
 - `agents/CARDS.md`, Gemini app: it cannot save, and in our test could not read a repo link or a ZIP. You paste the text it gives you.
