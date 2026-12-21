@@ -10,6 +10,7 @@ Read `IDENTITY.md`, then this, then only the folder you are working in.
 | The owner asks how something works, or about connecting a tool | `FAQ.md` |
 | The owner uses the app's own goals, notes or spaces screens | `agents/NATIVE-SURFACES.md` |
 | The owner asks about backups, undo, privacy or keeping work safe | `SAFETY.md` |
+| The owner states an objective, a task passes from one assistant to another, or the goal is reach | `agents/PARTNER.md` |
 | Otherwise | the next action in whichever of those goal files exists |
 
 `_config/rules.md` applies everywhere. Other packs (a ninety-day plan, a new-hire plan) are separate downloads; if the owner adds one as a folder, open it only when they ask, and its own rules win inside its folder.
