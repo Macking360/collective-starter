@@ -1,5 +1,11 @@
 # Changes
 
+## 0.6.3 (2026-12-21)
+Two ways of working that came up while running real campaigns with an assistant.
+- New `agents/PARTNER.md`: (1) the owner is not the router: decisions go to the owner in chat, anything an assistant can carry out goes in `my_plan/queue.md` for a working assistant to claim and receipt; (2) the chain from an objective to finished work, every link a file, and the next step is always the first missing one; (3) for reach goals, act as a partner: one anchor per area, state the whole board first, sensible pacing, talk first and report second.
+- New `_templates/objectives.md` and `_templates/work-order.md`.
+- Rule 27 in `_config/rules.md` and a row on `CONTEXT.md`. Nothing is posted or sent without the owner's yes, as before.
+
 ## 0.6.2 (2026-12-20)
 From a real case: a video was posted by hand from the phone, and the assistant that was meant to post it did not know and was still waiting to.
 - New `log/POSTED.md`: one shared list of what has gone out, a row per item per place, added by whoever was there, including when the owner tapped the last button.
