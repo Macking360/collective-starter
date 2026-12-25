@@ -1,5 +1,24 @@
 # Changes
 
+## 0.7.0 (2026-12-25)
+One release that folds in 0.6.4, 0.6.5 and the rule 21 fix below (they were never published on their own), and adds an optional step after the first win.
+- New `agents/WIN-POST.md` and rule 29: after the first win is saved, the assistant offers once, default no, to help the owner write a short post in their own words. Their words first; it never invents or enlarges a win; "no win yet" ends it. It asks privately about any family tie, payment or gift connected to the makers and puts a plain disclosure at the top of the post if there is one. It saves a draft (`01_first-win/output/post-draft-YYYY-MM-DD.md`); the owner posts by hand and the post is logged with `tools/posted.py`. No link, sign-up or invitation to join anything. `01_first-win/CONTEXT.md` step 5, `START.md` step 7, a `CONTEXT.md` map row and a `FAQ.md` answer point to it.
+- Rule 21, checking by eye: it now says what to skip, as `tools/map_check.py` does (anything in `my_plan/`, `output/`, `log/` or `archive/`, and names with `YYYY` or `<...>`), to look for a named file from its folder first and then from the top, and never to create a file just to clear the check. `01_first-win/CONTEXT.md` names `../START.md`, so the path works from the folder.
+- `CONTEXT.md`: the rows for the shape check and the assistant roles sit inside the table (they had landed after the closing paragraphs).
+- 0.6.4 and 0.6.5, below, are part of this release.
+
+## 0.6.5 (2026-12-22)
+What each kind of assistant is for, after we tried Grok for X.
+- New `agents/ROLES.md`: four jobs (publishing, listening, building, drafting) and who usually does each. Grok is the listening and drafting assistant for X and does not post; the page says what it is good for and what it is not. No plan names, prices or model names, because they go out of date.
+- A pointer to it from `agents/CARDS.md` and a row on `CONTEXT.md`.
+
+## 0.6.4 (2026-12-22)
+How the folder keeps its shape when only a phone assistant works in it, from a question about whether a repo drifts when the assistant is not always attached.
+- New `agents/SHAPE.md`: a five-question check any assistant runs at the end of a session that changed a file, in the weekly review, and at the start of a session if the last one ended suddenly. It is answered by looking; the two checker scripts are an extra for assistants on a computer. The report to the owner is one plain line, or one question.
+- Rule 28 and a row on `CONTEXT.md`. Weekly review step 3 now runs the check.
+- `AGENTS.md` points at the page, so an assistant finds it on every upgrade even if the owner has not merged the new `CONTEXT.md` and rules yet. The first step is at the save: name the new file on its folder's page in the same batch. From a trial on Muse: it ran the check and was honest when asked, but left a just-saved file unlisted until the page was reached some other way.
+- No GitHub Actions, scripts or settings are needed or asked of the owner.
+
 ## 0.6.3 (2026-12-21)
 Two ways of working that came up while running real campaigns with an assistant.
 - New `agents/PARTNER.md`: (1) the owner is not the router: decisions go to the owner in chat, anything an assistant can carry out goes in `my_plan/queue.md` for a working assistant to claim and receipt; (2) the chain from an objective to finished work, every link a file, and the next step is always the first missing one; (3) for reach goals, act as a partner: one anchor per area, state the whole board first, sensible pacing, talk first and report second.

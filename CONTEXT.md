@@ -11,6 +11,9 @@ Read `IDENTITY.md`, then this, then only the folder you are working in.
 | The owner uses the app's own goals, notes or spaces screens | `agents/NATIVE-SURFACES.md` |
 | The owner asks about backups, undo, privacy or keeping work safe | `SAFETY.md` |
 | The owner states an objective, a task passes from one assistant to another, or the goal is reach | `agents/PARTNER.md` |
+| A session ends, or it is the weekly review: is everything filed, nothing loose, the log signed | `agents/SHAPE.md` |
+| You are deciding which assistant should do a job (post, listen on X, build, draft) | `agents/ROLES.md` |
+| The first win is saved and read back | Offer once, default no: help with a short post (`agents/WIN-POST.md`) |
 | Otherwise | the next action in whichever of those goal files exists |
 
 `_config/rules.md` applies everywhere. Other packs (a ninety-day plan, a new-hire plan) are separate downloads; if the owner adds one as a folder, open it only when they ask, and its own rules win inside its folder.

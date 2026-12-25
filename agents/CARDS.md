@@ -1,5 +1,7 @@
 # What each AI can do with your repo
 
+This page is about whether an AI can open and save to your folder. For which assistant suits which job (posting, listening on X, building, drafting), see `ROLES.md`.
+
 Checked 14 December 2026 (the Grok and Gemini app rows and the Grok section: 19 December 2026). These change often: your own test beats this page.
 
 | AI | Your repo | How we know | Good for here |

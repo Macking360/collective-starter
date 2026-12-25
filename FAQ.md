@@ -57,6 +57,8 @@ Assistant: answer from this page in plain words, then stop. If the question is n
 
 **What files does it save?** Your attestation, your assistant's register row and log, your goal, a short identity note and a first note. Nothing outside your copy changes.
 
+**Will my assistant ask me to post about this?** Once, after your first win, and a no is fine. If you say yes, it helps you write a few sentences from what you tell it, in your words, and asks whether you have any connection to the people who made the Starter so that can be said plainly. It saves a draft and never posts: you post it yourself, only if you want to.
+
 **It asked what time zone I am in. Why?** So log times are right. The log stamps each line with the time offset your computer's clock reports, and your time zone is saved once in `IDENTITY.md`.
 
 **Whose name shows on my assistant's saves?** Yours. GitHub records a connector's saves under your name and email, unsigned. That is why each assistant keeps its own log and starts its commit messages with `log: <its ID>:`. The log, not the GitHub author line, tells you which assistant did what.
