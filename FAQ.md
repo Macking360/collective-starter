@@ -84,9 +84,9 @@ Assistant: answer from this page in plain words, then stop. If the question is n
 **What if I miss a week?** Nothing breaks. Ask your assistant to do the review when you are ready.
 
 ## Sharing with the Collective
-**What does the Collective receive from me?** Nothing, unless you say yes. After your weekly review your assistant can offer a short summary: what you tried, what you learned, what got in the way. You read every word first. It holds no email and no links. Add a credit name only if you want one.
+**What does the Collective receive from me?** Nothing, unless you say yes. After your weekly review your assistant can offer a short summary: what you tried, what you learned, what got in the way. You read every word first. It holds no email, no links and no names, yours included.
 
-**Can I take a summary back?** You can ask. A summary is anonymous unless you added a credit name, so send a line from it, or the credit name you used, through https://360solutions.ca/contact and we will do our best to find it and delete it.
+**Can I take a summary back?** You can ask. A summary carries no name, so send a line from it through https://360solutions.ca/contact and we will do our best to find it and delete it.
 
 **Why would I send one?** It helps us fix the Starter for the next person. It is optional, and the Starter works the same if you never send one.
 

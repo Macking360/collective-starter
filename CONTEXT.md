@@ -14,7 +14,7 @@ Read `IDENTITY.md`, then this, then only the folder you are working in.
 | A session ends, or it is the weekly review: is everything filed, nothing loose, the log signed | `agents/SHAPE.md` |
 | You are deciding which assistant should do a job (post, listen on X, build, draft) | `agents/ROLES.md` |
 | The first win is saved and read back | Offer once, default no: help with a short post (`agents/WIN-POST.md`) |
-| Otherwise | the next action in whichever of those goal files exists |
+| Otherwise, or "what is next?" | the next action, found as rule 33 says |
 
 `_config/rules.md` applies everywhere. Other packs (a ninety-day plan, a new-hire plan) are separate downloads; if the owner adds one as a folder, open it only when they ask, and its own rules win inside its folder.
 

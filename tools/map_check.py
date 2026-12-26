@@ -5,6 +5,7 @@
 Exit 1 if anything is wrong:
   - a numbered folder (01_..., 02_...) is not on CONTEXT.md, or has no CONTEXT.md of its own
   - a CONTEXT.md names a file or folder that is not there (from its own folder or the top)
+  - a numbered folder's CONTEXT.md names a later numbered folder (rule 30: work flows one way)
   - a file is over its size: AGENTS.md and CLAUDE.md 60 lines, any CONTEXT.md 80,
     other .md files 200 (the log, archive/ and CHANGELOG.md are exempt)
 Paths the owner's work creates later (my_plan/, output/, log/, archive/, and names
@@ -50,6 +51,10 @@ def main():
     for contract in [ROOT / "CONTEXT.md"] + [s / "CONTEXT.md" for s in stages if (s / "CONTEXT.md").exists()]:
         text = contract.read_text(encoding="utf-8-sig")
         for token in named_paths(text):
+            if contract.parent != ROOT and "<" not in token:
+                later = re.match(r"(?:\.\./)?(\d\d)_", token)
+                if later and int(later.group(1)) > int(contract.parent.name[:2]):
+                    problems.append(f"{contract.relative_to(ROOT).as_posix()}: names `{token}`, a later folder (rule 30)")
             if token.startswith("python ") or created_later(token):
                 continue
             if not (contract.parent / token).resolve().exists() and not (ROOT / token).exists():

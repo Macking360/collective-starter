@@ -1,5 +1,14 @@
 # Changes
 
+## 0.8.0 (2026-12-26)
+Five new working rules, clearer wording where assistants stumbled in testing, and no names anywhere in what goes to the Collective.
+- Rules 30 to 34 in `_config/rules.md`: work flows one way, where things stand comes from the folders, the same work again is a new input, leave the next step written down (as the last line of the dated note, never in a post draft, never replacing the owner's goal), and ask when the map does not say where a request goes.
+- Rule 28 says to name a saved file with its path from its folder (for example `output/note-2026-12-27.md`); rule 23 says naming a saved file on a `CONTEXT.md` needs no decision line.
+- `CONTEXT.md` map: the last row points to rule 33 for "what is next?". `02_weekly-review/CONTEXT.md`: the first review of the folder stops after step 3, whether it is a day-zero one or comes a week later.
+- `_templates/stage-CONTEXT.md` and `tools/map_check.py`: a numbered folder that names a later numbered folder is flagged.
+- The summary to the Collective has no `credit_name` field, and its Never list now includes your own name or handle. `FAQ.md` no longer offers a credit name and says a summary carries no name.
+- Nothing else changes: the optional post about your first win (`agents/WIN-POST.md`, rule 29) works as in 0.7.0.
+
 ## 0.7.0 (2026-12-25)
 One release that folds in 0.6.4, 0.6.5 and the rule 21 fix below (they were never published on their own), and adds an optional step after the first win.
 - New `agents/WIN-POST.md` and rule 29: after the first win is saved, the assistant offers once, default no, to help the owner write a short post in their own words. Their words first; it never invents or enlarges a win; "no win yet" ends it. It asks privately about any family tie, payment or gift connected to the makers and puts a plain disclosure at the top of the post if there is one. It saves a draft (`01_first-win/output/post-draft-YYYY-MM-DD.md`); the owner posts by hand and the post is logged with `tools/posted.py`. No link, sign-up or invitation to join anything. `01_first-win/CONTEXT.md` step 5, `START.md` step 7, a `CONTEXT.md` map row and a `FAQ.md` answer point to it.
