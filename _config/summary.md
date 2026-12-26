@@ -11,10 +11,9 @@ Only these fields. Anything else is refused.
 | `lesson` | what you did, what happened, when it would apply, up to 1000 |
 | `blocker` | what got in the way (optional), up to 500 |
 | `assistant` | which assistant helped (optional) |
-| `credit_name` | the owner's name for credit (optional, off unless they ask) |
 | `pack_version` | from `VERSION` (optional) |
 
-Never: names of other people or customers, anything about a person you hired (name, performance, private details), messages, contact details, account or ad numbers, passwords, or exact money figures.
+Never: your own name or handle, names of other people or customers, anything about a person you hired (name, performance, private details), messages, contact details, account or ad numbers, passwords, or exact money figures.
 
 ## Sending
 

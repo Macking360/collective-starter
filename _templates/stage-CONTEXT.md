@@ -2,7 +2,7 @@
 
 Copy this file into a new numbered folder (for example `03_<the-work>/CONTEXT.md`), add an empty `output/` folder beside it, and put the folder on the map in `../CONTEXT.md`. Delete this paragraph.
 
-**Reads:** each file this work needs, the part of it, and why.
+**Reads:** each file this work needs, the part of it, and why. Only earlier folders and the shared files at the top (rule 30), never a later folder.
 - `../my_plan/goal.md`, this week's actions: to know what the work is for.
 
 **Does:**
