@@ -1,5 +1,10 @@
 # Changes
 
+## 0.8.1 (2026-12-28)
+A first question anyone can answer.
+- `01_first-win/CONTEXT.md`: the first question gives three example answers and a "not sure yet" path, so nobody is left stuck on a blank. If they are not sure, the assistant asks one easier thing and offers two or three goals in their own words; nothing is written that the owner has not said yes to.
+- Nothing else changes. No new files, no new fields, nothing sent that was not sent before.
+
 ## 0.8.0 (2026-12-26)
 Five new working rules, clearer wording where assistants stumbled in testing, and no names anywhere in what goes to the Collective.
 - Rules 30 to 34 in `_config/rules.md`: work flows one way, where things stand comes from the folders, the same work again is a new input, leave the next step written down (as the last line of the dated note, never in a post draft, never replacing the owner's goal), and ask when the map does not say where a request goes.
