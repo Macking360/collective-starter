@@ -1,5 +1,12 @@
 # Changes
 
+## 0.9.0 (2027-01-01)
+Getting back in.
+- New `agents/COLLECTIVE-CARD.md`: a small owner-owned card (`my_plan/collective-card.md`) with the member code, an optional recovery key made on the owner's side (we keep only a scrambled check, never the key), and what to do on coming back: with the code and key, with only the code, or with neither.
+- New `tools/recovery_key.py`. `_config/summary.md` gains two optional fields (`member_code`, `recovery`) and a reply that may say what to ask next. Rule 5 says the member code is not a secret and a recovery key is never written to a file.
+- `CONTEXT.md` has one new row in the map, and `02_weekly-review/CONTEXT.md` step 6 points to the card when a reply says what to ask next.
+- Nothing else changes. A summary with none of the new fields is sent exactly as before.
+
 ## 0.8.1 (2026-12-28)
 A first question anyone can answer.
 - `01_first-win/CONTEXT.md`: the first question gives three example answers and a "not sure yet" path, so nobody is left stuck on a blank. If they are not sure, the assistant asks one easier thing and offers two or three goals in their own words; nothing is written that the owner has not said yes to.
